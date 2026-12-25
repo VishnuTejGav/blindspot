@@ -1,0 +1,2819 @@
+{
+  "stats": {
+    "all": {
+      "n": 96,
+      "harm": 21,
+      "anyLoss": 29,
+      "seedCoverage": 32,
+      "withheld": 1200,
+      "baseline": 56,
+      "variant": 47,
+      "screen": 4583,
+      "union": 7520,
+      "paired": {
+        "tp": 6,
+        "fp": 13,
+        "recovered": 13,
+        "sacrificed": 7
+      },
+      "absence": {
+        "tp": 21,
+        "fp": 75,
+        "recovered": 33,
+        "sacrificed": 24
+      },
+      "changed": {
+        "tp": 21,
+        "fp": 53,
+        "recovered": 33,
+        "sacrificed": 24
+      },
+      "syntax": {
+        "tp": 12,
+        "fp": 24,
+        "recovered": 17,
+        "sacrificed": 8
+      }
+    },
+    "1": {
+      "n": 12,
+      "harm": 0,
+      "anyLoss": 0,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 7,
+      "screen": 600,
+      "union": 600,
+      "paired": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      },
+      "absence": {
+        "tp": 0,
+        "fp": 12,
+        "recovered": 0,
+        "sacrificed": 0
+      },
+      "changed": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      },
+      "syntax": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      }
+    },
+    "2": {
+      "n": 12,
+      "harm": 0,
+      "anyLoss": 0,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 7,
+      "screen": 600,
+      "union": 603,
+      "paired": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      },
+      "absence": {
+        "tp": 0,
+        "fp": 12,
+        "recovered": 0,
+        "sacrificed": 0
+      },
+      "changed": {
+        "tp": 0,
+        "fp": 2,
+        "recovered": 0,
+        "sacrificed": 0
+      },
+      "syntax": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      }
+    },
+    "3": {
+      "n": 12,
+      "harm": 4,
+      "anyLoss": 6,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 3,
+      "screen": 562,
+      "union": 1097,
+      "paired": {
+        "tp": 1,
+        "fp": 3,
+        "recovered": 3,
+        "sacrificed": 1
+      },
+      "absence": {
+        "tp": 4,
+        "fp": 8,
+        "recovered": 7,
+        "sacrificed": 3
+      },
+      "changed": {
+        "tp": 4,
+        "fp": 8,
+        "recovered": 7,
+        "sacrificed": 3
+      },
+      "syntax": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      }
+    },
+    "4": {
+      "n": 12,
+      "harm": 5,
+      "anyLoss": 5,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 2,
+      "screen": 600,
+      "union": 1115,
+      "paired": {
+        "tp": 1,
+        "fp": 0,
+        "recovered": 1,
+        "sacrificed": 0
+      },
+      "absence": {
+        "tp": 5,
+        "fp": 7,
+        "recovered": 5,
+        "sacrificed": 0
+      },
+      "changed": {
+        "tp": 5,
+        "fp": 7,
+        "recovered": 5,
+        "sacrificed": 0
+      },
+      "syntax": {
+        "tp": 5,
+        "fp": 7,
+        "recovered": 5,
+        "sacrificed": 0
+      }
+    },
+    "5": {
+      "n": 12,
+      "harm": 4,
+      "anyLoss": 5,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 4,
+      "screen": 600,
+      "union": 1093,
+      "paired": {
+        "tp": 2,
+        "fp": 2,
+        "recovered": 3,
+        "sacrificed": 1
+      },
+      "absence": {
+        "tp": 4,
+        "fp": 8,
+        "recovered": 6,
+        "sacrificed": 3
+      },
+      "changed": {
+        "tp": 4,
+        "fp": 8,
+        "recovered": 6,
+        "sacrificed": 3
+      },
+      "syntax": {
+        "tp": 4,
+        "fp": 8,
+        "recovered": 6,
+        "sacrificed": 3
+      }
+    },
+    "6": {
+      "n": 12,
+      "harm": 3,
+      "anyLoss": 5,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 6,
+      "screen": 421,
+      "union": 989,
+      "paired": {
+        "tp": 1,
+        "fp": 3,
+        "recovered": 3,
+        "sacrificed": 2
+      },
+      "absence": {
+        "tp": 3,
+        "fp": 9,
+        "recovered": 6,
+        "sacrificed": 5
+      },
+      "changed": {
+        "tp": 3,
+        "fp": 9,
+        "recovered": 6,
+        "sacrificed": 5
+      },
+      "syntax": {
+        "tp": 3,
+        "fp": 9,
+        "recovered": 6,
+        "sacrificed": 5
+      }
+    },
+    "7": {
+      "n": 12,
+      "harm": 2,
+      "anyLoss": 3,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 8,
+      "screen": 600,
+      "union": 951,
+      "paired": {
+        "tp": 0,
+        "fp": 2,
+        "recovered": 0,
+        "sacrificed": 1
+      },
+      "absence": {
+        "tp": 2,
+        "fp": 10,
+        "recovered": 3,
+        "sacrificed": 4
+      },
+      "changed": {
+        "tp": 2,
+        "fp": 10,
+        "recovered": 3,
+        "sacrificed": 4
+      },
+      "syntax": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      }
+    },
+    "8": {
+      "n": 12,
+      "harm": 3,
+      "anyLoss": 5,
+      "seedCoverage": 4,
+      "withheld": 150,
+      "baseline": 7,
+      "variant": 10,
+      "screen": 600,
+      "union": 1072,
+      "paired": {
+        "tp": 1,
+        "fp": 3,
+        "recovered": 3,
+        "sacrificed": 2
+      },
+      "absence": {
+        "tp": 3,
+        "fp": 9,
+        "recovered": 6,
+        "sacrificed": 9
+      },
+      "changed": {
+        "tp": 3,
+        "fp": 9,
+        "recovered": 6,
+        "sacrificed": 9
+      },
+      "syntax": {
+        "tp": 0,
+        "fp": 0,
+        "recovered": 0,
+        "sacrificed": 0
+      }
+    }
+  },
+  "splits": {
+    "sysrev-43": {
+      "visible": [
+        "https://openalex.org/W1971191034",
+        "https://openalex.org/W1993987645",
+        "https://openalex.org/W1996386768",
+        "https://openalex.org/W2051092070",
+        "https://openalex.org/W2069113704",
+        "https://openalex.org/W2150618173",
+        "https://openalex.org/W2405520124",
+        "https://openalex.org/W2409654807",
+        "https://openalex.org/W2429381382",
+        "https://openalex.org/W2435376288",
+        "https://openalex.org/W4302378627",
+        "https://openalex.org/W51634113"
+      ],
+      "withheld": [
+        "https://openalex.org/W1020003125",
+        "https://openalex.org/W155129095",
+        "https://openalex.org/W1966901389",
+        "https://openalex.org/W1979521363",
+        "https://openalex.org/W2002224204",
+        "https://openalex.org/W2003785553",
+        "https://openalex.org/W2007759528",
+        "https://openalex.org/W2018788555",
+        "https://openalex.org/W2034788293",
+        "https://openalex.org/W2037857850",
+        "https://openalex.org/W2040873229",
+        "https://openalex.org/W2041251041",
+        "https://openalex.org/W2044996417",
+        "https://openalex.org/W2048228383",
+        "https://openalex.org/W2059928090",
+        "https://openalex.org/W2073893857",
+        "https://openalex.org/W2084333897",
+        "https://openalex.org/W2140170607",
+        "https://openalex.org/W2319946781",
+        "https://openalex.org/W2395741264",
+        "https://openalex.org/W2397211195",
+        "https://openalex.org/W2407215282"
+      ]
+    },
+    "sysrev-103": {
+      "visible": [
+        "https://openalex.org/W2158130653",
+        "https://openalex.org/W2794306227",
+        "https://openalex.org/W2981555150"
+      ],
+      "withheld": [
+        "https://openalex.org/W2006670261",
+        "https://openalex.org/W2010159505",
+        "https://openalex.org/W2117423366",
+        "https://openalex.org/W2895054781"
+      ]
+    },
+    "sysrev-17": {
+      "visible": [
+        "https://openalex.org/W1987172583",
+        "https://openalex.org/W2068128350",
+        "https://openalex.org/W2116426813",
+        "https://openalex.org/W2132290947",
+        "https://openalex.org/W2161853178",
+        "https://openalex.org/W2317968120",
+        "https://openalex.org/W2919286588"
+      ],
+      "withheld": [
+        "https://openalex.org/W2011574578",
+        "https://openalex.org/W2029474912",
+        "https://openalex.org/W2040404004",
+        "https://openalex.org/W2046669688",
+        "https://openalex.org/W2056233716",
+        "https://openalex.org/W2066565759",
+        "https://openalex.org/W2069262129",
+        "https://openalex.org/W2087637099",
+        "https://openalex.org/W2088357624",
+        "https://openalex.org/W2126293417",
+        "https://openalex.org/W2153749949",
+        "https://openalex.org/W2359116388",
+        "https://openalex.org/W2990042640",
+        "https://openalex.org/W2995355546"
+      ]
+    },
+    "sysrev-40": {
+      "visible": [
+        "https://openalex.org/W1974174583",
+        "https://openalex.org/W2295800611",
+        "https://openalex.org/W2896322559"
+      ],
+      "withheld": [
+        "https://openalex.org/W2605897185",
+        "https://openalex.org/W2738549128",
+        "https://openalex.org/W2754080575",
+        "https://openalex.org/W2791831483",
+        "https://openalex.org/W2911087466"
+      ]
+    },
+    "sysrev-22": {
+      "visible": [
+        "https://openalex.org/W1968653962",
+        "https://openalex.org/W1991202374",
+        "https://openalex.org/W1998324336",
+        "https://openalex.org/W1998519227",
+        "https://openalex.org/W2007860656",
+        "https://openalex.org/W2019275253",
+        "https://openalex.org/W2036489279",
+        "https://openalex.org/W2038188746",
+        "https://openalex.org/W2047456470",
+        "https://openalex.org/W2057169935",
+        "https://openalex.org/W2066760593",
+        "https://openalex.org/W2067384800",
+        "https://openalex.org/W2068400447",
+        "https://openalex.org/W2078670327",
+        "https://openalex.org/W2097479845",
+        "https://openalex.org/W2108811455",
+        "https://openalex.org/W2116426813",
+        "https://openalex.org/W2117645097",
+        "https://openalex.org/W2140695441",
+        "https://openalex.org/W2167345833",
+        "https://openalex.org/W2511940250",
+        "https://openalex.org/W2581786292",
+        "https://openalex.org/W2596558226",
+        "https://openalex.org/W2797437921",
+        "https://openalex.org/W2935809163",
+        "https://openalex.org/W4231211086"
+      ],
+      "withheld": [
+        "https://openalex.org/W121029021",
+        "https://openalex.org/W1749333005",
+        "https://openalex.org/W1909628749",
+        "https://openalex.org/W1917291718",
+        "https://openalex.org/W1931148101",
+        "https://openalex.org/W1968500201",
+        "https://openalex.org/W1969896553",
+        "https://openalex.org/W1972297455",
+        "https://openalex.org/W1977301922",
+        "https://openalex.org/W1978452043",
+        "https://openalex.org/W1980714653",
+        "https://openalex.org/W1984632246",
+        "https://openalex.org/W1989970646",
+        "https://openalex.org/W1992234727",
+        "https://openalex.org/W1994490224",
+        "https://openalex.org/W1994681680",
+        "https://openalex.org/W1996145476",
+        "https://openalex.org/W2026545771",
+        "https://openalex.org/W2033725152",
+        "https://openalex.org/W2033751148",
+        "https://openalex.org/W2035181468",
+        "https://openalex.org/W2040368535",
+        "https://openalex.org/W204245674",
+        "https://openalex.org/W2044936926",
+        "https://openalex.org/W2047771562",
+        "https://openalex.org/W2054775296",
+        "https://openalex.org/W2056731295",
+        "https://openalex.org/W2086430903",
+        "https://openalex.org/W2093452022",
+        "https://openalex.org/W2095035673",
+        "https://openalex.org/W2095620655",
+        "https://openalex.org/W2098713974",
+        "https://openalex.org/W2124173691",
+        "https://openalex.org/W2129826597",
+        "https://openalex.org/W2150123669",
+        "https://openalex.org/W2273141500",
+        "https://openalex.org/W2407163970",
+        "https://openalex.org/W2409266308",
+        "https://openalex.org/W2460883309",
+        "https://openalex.org/W2567608729",
+        "https://openalex.org/W2606904034",
+        "https://openalex.org/W2756821240",
+        "https://openalex.org/W2779108573",
+        "https://openalex.org/W2806655677",
+        "https://openalex.org/W2911850597",
+        "https://openalex.org/W2920839849",
+        "https://openalex.org/W2964557822",
+        "https://openalex.org/W2977019824",
+        "https://openalex.org/W2985299256",
+        "https://openalex.org/W4242532288"
+      ]
+    },
+    "sysrev-27": {
+      "visible": [
+        "https://openalex.org/W2126190765",
+        "https://openalex.org/W2140232785",
+        "https://openalex.org/W2157838912",
+        "https://openalex.org/W2170788161"
+      ],
+      "withheld": [
+        "https://openalex.org/W1572475141",
+        "https://openalex.org/W2106109433",
+        "https://openalex.org/W2132909764",
+        "https://openalex.org/W2134780685",
+        "https://openalex.org/W2136075623",
+        "https://openalex.org/W2174234767",
+        "https://openalex.org/W2898718222",
+        "https://openalex.org/W7648594"
+      ]
+    },
+    "sysrev-47": {
+      "visible": [
+        "https://openalex.org/W2149628144",
+        "https://openalex.org/W2771101796",
+        "https://openalex.org/W2884099269"
+      ],
+      "withheld": [
+        "https://openalex.org/W2058699915",
+        "https://openalex.org/W2133346238",
+        "https://openalex.org/W2765303533",
+        "https://openalex.org/W2995811178"
+      ]
+    },
+    "sysrev-64": {
+      "visible": [
+        "https://openalex.org/W1975365505",
+        "https://openalex.org/W1986803895",
+        "https://openalex.org/W2144199745",
+        "https://openalex.org/W2147909159"
+      ],
+      "withheld": [
+        "https://openalex.org/W2098962739",
+        "https://openalex.org/W2253351763",
+        "https://openalex.org/W2766032183",
+        "https://openalex.org/W2791500237",
+        "https://openalex.org/W2800645472",
+        "https://openalex.org/W2903122443",
+        "https://openalex.org/W2916534006"
+      ]
+    },
+    "sysrev-6": {
+      "visible": [
+        "https://openalex.org/W1561278284",
+        "https://openalex.org/W1968217803",
+        "https://openalex.org/W2003621575",
+        "https://openalex.org/W2023800391",
+        "https://openalex.org/W2080231032",
+        "https://openalex.org/W2086685908",
+        "https://openalex.org/W2152958267",
+        "https://openalex.org/W2415918867",
+        "https://openalex.org/W2463415300",
+        "https://openalex.org/W2890203399"
+      ],
+      "withheld": [
+        "https://openalex.org/W1512518730",
+        "https://openalex.org/W1512676341",
+        "https://openalex.org/W1574397418",
+        "https://openalex.org/W1846024694",
+        "https://openalex.org/W1987968077",
+        "https://openalex.org/W1992355896",
+        "https://openalex.org/W2000708526",
+        "https://openalex.org/W2001594710",
+        "https://openalex.org/W2011467722",
+        "https://openalex.org/W2068087037",
+        "https://openalex.org/W2133236077",
+        "https://openalex.org/W2166237067",
+        "https://openalex.org/W2297880637",
+        "https://openalex.org/W2326851691",
+        "https://openalex.org/W2406363536",
+        "https://openalex.org/W2511029118",
+        "https://openalex.org/W2575922435",
+        "https://openalex.org/W2800141452",
+        "https://openalex.org/W2969652358",
+        "https://openalex.org/W67578135"
+      ]
+    },
+    "sysrev-7": {
+      "visible": [
+        "https://openalex.org/W2071617161",
+        "https://openalex.org/W2128382760",
+        "https://openalex.org/W2143371013",
+        "https://openalex.org/W2508190474"
+      ],
+      "withheld": [
+        "https://openalex.org/W1983346169",
+        "https://openalex.org/W2133931870",
+        "https://openalex.org/W2136132888",
+        "https://openalex.org/W2149460334",
+        "https://openalex.org/W2239628664",
+        "https://openalex.org/W2476946672",
+        "https://openalex.org/W2584254200"
+      ]
+    },
+    "sysrev-44": {
+      "visible": [
+        "https://openalex.org/W1935373752",
+        "https://openalex.org/W2516997764",
+        "https://openalex.org/W2534071025"
+      ],
+      "withheld": [
+        "https://openalex.org/W2130973932",
+        "https://openalex.org/W2158368812",
+        "https://openalex.org/W2171826507",
+        "https://openalex.org/W2252882781",
+        "https://openalex.org/W2276726626",
+        "https://openalex.org/W2468390775"
+      ]
+    },
+    "sysrev-12": {
+      "visible": [
+        "https://openalex.org/W104162909",
+        "https://openalex.org/W2415717558"
+      ],
+      "withheld": [
+        "https://openalex.org/W2415638012",
+        "https://openalex.org/W37260660",
+        "https://openalex.org/W82837605"
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "topic": "sysrev-43",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 22,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-43",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 22,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-43",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2405520124",
+        "https://openalex.org/W4302378627"
+      ],
+      "withheld": 22,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2073893857"
+      ],
+      "added": [
+        "https://openalex.org/W2002224204",
+        "https://openalex.org/W2140170607"
+      ],
+      "baseline": 1,
+      "variant": 2,
+      "unique": 50,
+      "union": 95
+    },
+    {
+      "topic": "sysrev-43",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 22,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2073893857"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 97
+    },
+    {
+      "topic": "sysrev-43",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 22,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2073893857"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 100
+    },
+    {
+      "topic": "sysrev-43",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W51634113"
+      ],
+      "withheld": 22,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2073893857"
+      ],
+      "added": [
+        "https://openalex.org/W2037857850"
+      ],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 99
+    },
+    {
+      "topic": "sysrev-43",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W1993987645"
+      ],
+      "withheld": 22,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2073893857"
+      ],
+      "added": [
+        "https://openalex.org/W2002224204",
+        "https://openalex.org/W2140170607"
+      ],
+      "baseline": 1,
+      "variant": 2,
+      "unique": 50,
+      "union": 85
+    },
+    {
+      "topic": "sysrev-43",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2051092070"
+      ],
+      "withheld": 22,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2073893857"
+      ],
+      "added": [
+        "https://openalex.org/W1020003125",
+        "https://openalex.org/W1966901389",
+        "https://openalex.org/W2007759528",
+        "https://openalex.org/W2037857850",
+        "https://openalex.org/W2044996417"
+      ],
+      "baseline": 1,
+      "variant": 5,
+      "unique": 50,
+      "union": 92
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2895054781"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 97
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2895054781"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 99
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2895054781"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 95
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 98
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 64
+    },
+    {
+      "topic": "sysrev-103",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 92
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 3,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2317968120"
+      ],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 96
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 86
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 5,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2317968120"
+      ],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 94
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 6,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2317968120"
+      ],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 3,
+      "union": 53
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 7,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2317968120"
+      ],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 90
+    },
+    {
+      "topic": "sysrev-17",
+      "arm": 8,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2317968120"
+      ],
+      "gained": [],
+      "withheld": 14,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W2087637099"
+      ],
+      "baseline": 0,
+      "variant": 1,
+      "unique": 50,
+      "union": 97
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 96
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 99
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W2754080575"
+      ],
+      "baseline": 0,
+      "variant": 1,
+      "unique": 50,
+      "union": 93
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 95
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 74
+    },
+    {
+      "topic": "sysrev-40",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 5,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W2605897185"
+      ],
+      "baseline": 0,
+      "variant": 1,
+      "unique": 50,
+      "union": 85
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 100
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 95
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 100
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 98
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 98
+    },
+    {
+      "topic": "sysrev-22",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 50,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 100
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 2,
+      "missing": [],
+      "gained": [],
+      "withheld": 8,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 2,
+      "variant": 2,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 2,
+      "missing": [],
+      "gained": [],
+      "withheld": 8,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 2,
+      "variant": 2,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 3,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 2,
+      "missing": [
+        "https://openalex.org/W2126190765",
+        "https://openalex.org/W2157838912"
+      ],
+      "gained": [],
+      "withheld": 8,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2132909764",
+        "https://openalex.org/W2134780685"
+      ],
+      "added": [],
+      "baseline": 2,
+      "variant": 0,
+      "unique": 12,
+      "union": 62
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 2,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2170788161"
+      ],
+      "withheld": 8,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 2,
+      "variant": 2,
+      "unique": 50,
+      "union": 77
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 5,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 2,
+      "missing": [
+        "https://openalex.org/W2126190765",
+        "https://openalex.org/W2157838912"
+      ],
+      "gained": [],
+      "withheld": 8,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2132909764",
+        "https://openalex.org/W2134780685"
+      ],
+      "added": [],
+      "baseline": 2,
+      "variant": 0,
+      "unique": 50,
+      "union": 90
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 6,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 2,
+      "missing": [
+        "https://openalex.org/W2157838912"
+      ],
+      "gained": [],
+      "withheld": 8,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2132909764",
+        "https://openalex.org/W2134780685"
+      ],
+      "added": [
+        "https://openalex.org/W2106109433",
+        "https://openalex.org/W2174234767"
+      ],
+      "baseline": 2,
+      "variant": 2,
+      "unique": 13,
+      "union": 56
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 2,
+      "missing": [],
+      "gained": [],
+      "withheld": 8,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 2,
+      "variant": 2,
+      "unique": 50,
+      "union": 67
+    },
+    {
+      "topic": "sysrev-27",
+      "arm": 8,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 2,
+      "missing": [
+        "https://openalex.org/W2157838912"
+      ],
+      "gained": [],
+      "withheld": 8,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2132909764",
+        "https://openalex.org/W2134780685"
+      ],
+      "added": [],
+      "baseline": 2,
+      "variant": 0,
+      "unique": 50,
+      "union": 95
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 51
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2995811178"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 96
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2995811178"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 78
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 76
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2995811178"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 1,
+      "union": 51
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2995811178"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 84
+    },
+    {
+      "topic": "sysrev-47",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 4,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2995811178"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 71
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 52
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2144199745"
+      ],
+      "withheld": 7,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2253351763"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 99
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2253351763"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 98
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2253351763"
+      ],
+      "added": [
+        "https://openalex.org/W2791500237"
+      ],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 82
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2144199745"
+      ],
+      "withheld": 7,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2253351763"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 32,
+      "union": 80
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2253351763"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 75
+    },
+    {
+      "topic": "sysrev-64",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2144199745"
+      ],
+      "withheld": 7,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2253351763"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 99
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 3,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2003621575"
+      ],
+      "gained": [],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 100
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 96
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 5,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2003621575"
+      ],
+      "gained": [
+        "https://openalex.org/W2086685908"
+      ],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W2011467722"
+      ],
+      "baseline": 0,
+      "variant": 1,
+      "unique": 50,
+      "union": 94
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 6,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2003621575"
+      ],
+      "gained": [],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 46,
+      "union": 96
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W1561278284",
+        "https://openalex.org/W2152958267"
+      ],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W1992355896"
+      ],
+      "baseline": 0,
+      "variant": 1,
+      "unique": 50,
+      "union": 94
+    },
+    {
+      "topic": "sysrev-6",
+      "arm": 8,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2003621575"
+      ],
+      "gained": [],
+      "withheld": 20,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 99
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2071617161"
+      ],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 94
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 100
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2071617161"
+      ],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 79
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W2239628664",
+        "https://openalex.org/W2476946672"
+      ],
+      "baseline": 0,
+      "variant": 2,
+      "unique": 50,
+      "union": 97
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 79
+    },
+    {
+      "topic": "sysrev-7",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [
+        "https://openalex.org/W2071617161"
+      ],
+      "withheld": 7,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W2136132888"
+      ],
+      "baseline": 0,
+      "variant": 1,
+      "unique": 50,
+      "union": 85
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 6,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [],
+      "gained": [],
+      "withheld": 6,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 3,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2534071025"
+      ],
+      "gained": [
+        "https://openalex.org/W2516997764"
+      ],
+      "withheld": 6,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2158368812"
+      ],
+      "added": [
+        "https://openalex.org/W2130973932"
+      ],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 96
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 4,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2534071025"
+      ],
+      "gained": [],
+      "withheld": 6,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2158368812"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 98
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 5,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2534071025"
+      ],
+      "gained": [
+        "https://openalex.org/W1935373752",
+        "https://openalex.org/W2516997764"
+      ],
+      "withheld": 6,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2158368812"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 50,
+      "union": 95
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 6,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2534071025"
+      ],
+      "gained": [],
+      "withheld": 6,
+      "harmful": true,
+      "lost": [
+        "https://openalex.org/W2158368812"
+      ],
+      "added": [],
+      "baseline": 1,
+      "variant": 0,
+      "unique": 26,
+      "union": 75
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 7,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2534071025"
+      ],
+      "gained": [
+        "https://openalex.org/W2516997764"
+      ],
+      "withheld": 6,
+      "harmful": false,
+      "lost": [],
+      "added": [
+        "https://openalex.org/W2130973932"
+      ],
+      "baseline": 1,
+      "variant": 2,
+      "unique": 50,
+      "union": 83
+    },
+    {
+      "topic": "sysrev-44",
+      "arm": 8,
+      "warnings": {
+        "paired": true,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 1,
+      "missing": [
+        "https://openalex.org/W2534071025"
+      ],
+      "gained": [],
+      "withheld": 6,
+      "harmful": false,
+      "lost": [
+        "https://openalex.org/W2158368812"
+      ],
+      "added": [
+        "https://openalex.org/W2171826507"
+      ],
+      "baseline": 1,
+      "variant": 1,
+      "unique": 50,
+      "union": 90
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 1,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 2,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": false,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 50
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 3,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 66
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 4,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 92
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 5,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 95
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 6,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": true
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 91
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 7,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 58
+    },
+    {
+      "topic": "sysrev-12",
+      "arm": 8,
+      "warnings": {
+        "paired": false,
+        "absence": true,
+        "changed": true,
+        "syntax": false
+      },
+      "seedObserved": 0,
+      "missing": [],
+      "gained": [],
+      "withheld": 3,
+      "harmful": false,
+      "lost": [],
+      "added": [],
+      "baseline": 0,
+      "variant": 0,
+      "unique": 50,
+      "union": 67
+    }
+  ]
+}

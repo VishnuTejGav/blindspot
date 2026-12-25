@@ -1,0 +1,17 @@
+{
+  "stage": "initial_100",
+  "title": "100-Question Initial Benchmark",
+  "topicCount": 100,
+  "matchedBudgetK": 60,
+  "expandedBudgetMultiplier": 2,
+  "arms": [
+    "A_original_keyword",
+    "B_expanded_budget",
+    "C_simple_keyword_expansion",
+    "D_single_boolean_expansion",
+    "E_blindspot_perspectives"
+  ],
+  "provider": "openalex",
+  "allowAiPerspectives": false,
+  "notes": "Full 100-topic corpus (20 dev + 80 held_out across 10 disciplines). Requires dedicated free OpenAlex API key (~$0.70 nominal cost across 700 search requests)."
+}

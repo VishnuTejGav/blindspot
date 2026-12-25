@@ -1,0 +1,46 @@
+{
+  "name": "blindspot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discover overlooked academic papers, stress-test search strategies, and uncover terminology blind spots with verifiable provenance.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "generate:demos": "tsx scripts/generate-demos.ts"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^2.15.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@tailwindcss/postcss": "^4.1.6",
+    "@types/d3": "^7.4.3",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "^15.3.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.6",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.35"
+    }
+  }
+}

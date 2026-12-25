@@ -1,0 +1,17 @@
+{
+  "stage": "pilot_25",
+  "title": "25-Question Multi-Discipline Pilot",
+  "topicCount": 25,
+  "matchedBudgetK": 60,
+  "expandedBudgetMultiplier": 1.6667,
+  "arms": [
+    "A_original_keyword",
+    "B_expanded_budget",
+    "C_simple_keyword_expansion",
+    "D_single_boolean_expansion",
+    "E_blindspot_perspectives"
+  ],
+  "provider": "openalex",
+  "allowAiPerspectives": true,
+  "notes": "Balanced 25-question pilot (5 dev + 20 held_out across 10 disciplines). Arms A/C/D/E strictly matched at K=60 slots; Arm B is 100 slots (1.67x K, OpenAlex max single-page cap). Uses live Gemini 3.5 Flash-Lite terminology/perspectives cached inside the artifact for offline replay. Nominal OpenAlex cost: ~$0.175."
+}

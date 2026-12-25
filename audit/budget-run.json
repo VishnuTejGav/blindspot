@@ -1,0 +1,1827 @@
+{
+  "started": "2026-12-25T01:33:48.350Z",
+  "requests": [
+    {
+      "search": "academic performance sleep deprivation",
+      "size": 60,
+      "page": 1,
+      "status": 200,
+      "ms": 2771,
+      "results": [
+        {
+          "id": "https://openalex.org/W7161540182",
+          "doi": "https://doi.org/10.5281/zenodo.20265134",
+          "title": "Sleep Deprivation and Academic Performance",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4363678534",
+          "doi": "https://doi.org/10.1007/s41105-023-00457-1",
+          "title": "Sleep quality and sleep deprivation: relationship with academic performance in university students during examination period",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7215483092",
+          "doi": null,
+          "title": "Sleep Deprivation and its Effect on Academic Performance",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W4409447903",
+          "doi": "https://doi.org/10.36948/ijfmr.2025.v07i02.41260",
+          "title": "A Study On Sleep Deprivation And Academic Performance Of College Students",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W656945017",
+          "doi": "https://doi.org/10.1016/j.jtumed.2015.05.003",
+          "title": "Daytime sleepiness and chronic sleep deprivation effects on academic performance among the Sudanese medical students",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W7215510256",
+          "doi": null,
+          "title": "Relationship between sleep deprivation and academic performance of university students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7104842316",
+          "doi": "https://doi.org/10.5281/zenodo.17579876",
+          "title": "THE EFFECT OF SLEEP DEPRIVATION IN STUDENTS AND ITS ROLE IN ACADEMIC PERFORMANCE",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7128178325",
+          "doi": "https://doi.org/10.6084/m9.figshare.31288537",
+          "title": "The Impact of Sleep Deprivation on Academic Performance and Mental Health in Adolescents",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4322012400",
+          "doi": "https://doi.org/10.53350/pjmhs2023171289",
+          "title": "Impact of Sleep Deprivation on Academic Performance of Nursing Students at CMH, Lahore",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W3171745449",
+          "doi": null,
+          "title": "The Effects Of Sleep Deprivation Towards The Academic Performance Of Ustp-Oroquieta Students",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W7139090287",
+          "doi": "https://doi.org/10.17605/osf.io/hsfa9",
+          "title": "Sleep Deprivation and Academic Performance Among High School Students",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7169799770",
+          "doi": "https://doi.org/10.67440/ahj.v21i3s.1024",
+          "title": "Adolescent Sleep Deprivation Effects on Cognitive Performance and Academic Achievement Levels",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4405331795",
+          "doi": "https://doi.org/10.31764/ijeca.v7i2.24217",
+          "title": "Sleep Deprivation among Malaysian Students and the Impacts on Their Academic Performances: A Case Study",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4409829867",
+          "doi": "https://doi.org/10.70437/jedu.v2i2.18",
+          "title": "The Negative Impact of Sleep Deprivation on Students' Academic Performance",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7203899020",
+          "doi": "https://doi.org/10.5281/zenodo.22028298",
+          "title": "THE IMPACT OF SLEEP DEPRIVATION ON NURSING STUDENTS' ACADEMIC PERFORMANCE",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W300943489",
+          "doi": null,
+          "title": "The Impact of Sleep Deprivation on High School Academic Performance",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W2182712355",
+          "doi": null,
+          "title": "Sleep Deprivation and Academic Performance of Students in the Collage of Nursing at King Saud University",
+          "publication_year": 2013
+        },
+        {
+          "id": "https://openalex.org/W7225869079",
+          "doi": "https://doi.org/10.5281/zenodo.24149477",
+          "title": "The Price of Sleepless Nights: Sleep Deprivation and Academic Performance in Medical Students",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W3013088774",
+          "doi": "https://doi.org/10.5455/jpma.16468",
+          "title": "Factors associated with sleep deprivation and their impact on academic performance of hostelites of twin cities of Pakistan",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W7217952768",
+          "doi": null,
+          "title": "THE EFFECT OF SLEEP DEPRIVATION ON ACADEMIC PERFORMANCE AND MOTIVATION AMONG UNIVERSITY STUDENTS IN PESHAWAR",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4411083970",
+          "doi": "https://doi.org/10.70944/jhtw.v2i1.1597",
+          "title": "Effect of Sleep Deprivation on Academic Performance Among Wellness Students at Universiti Malaysia Kelantan",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4399398542",
+          "doi": "https://doi.org/10.46254/an14.20240416",
+          "title": "Multivariate Regression Analysis of Sleep Deprivation Through Academic Performance of Architecture Students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7221167657",
+          "doi": "https://doi.org/10.47191/ijcsrr/v9-i10-06",
+          "title": "Predictive Effects of Sleep Deprivation on the Academic Performance of Grade 12 General Academic Strand Learners",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2975090479",
+          "doi": "https://doi.org/10.5539/gjhs.v11n11p168",
+          "title": "Sleep Deprivation and Academic Performance of Nursing Students in a Tertiary Institution in Cross River State, Nigeria",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W4319781576",
+          "doi": "https://doi.org/10.37867/te140319",
+          "title": "AN ANALYTICAL STUDY TO ASSESS THE IMPACT OF SLEEP DEPRIVATION AND DEPRESSION ON ACADEMIC PERFORMANCE OF UNIVERSITY STUDENTS",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7213392556",
+          "doi": "https://doi.org/10.67203/gjhrr.2021.mutwq2xw",
+          "title": "EFFECT OF SLEEP DEPRIVATION, STRESS AND BURNOUT ON ACADEMIC PERFORMANCE OF UNDERGRADUATES STUDENTS OF BENUE STATE UNIVERSITY",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4213390061",
+          "doi": "https://doi.org/10.2991/assehr.k.220203.040",
+          "title": "The Relationship of Sleep Deprivation with the Poor Academic Performance and Adolescents’ Mental Health: A Review of Neuroscience Perspective",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7211975239",
+          "doi": "https://doi.org/10.5281/zenodo.22653103",
+          "title": "To Study the Effect of Sleep Deprivation on the Academic Performance and Cognitive Behaviour on Medical Students of Jammu Region",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7225057063",
+          "doi": "https://doi.org/10.21608/ejhc.2026.537572",
+          "title": "Impact of Sleep deprivation on academic performance and clinical practice among nursing students at king Abdulaziz University",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2184944358",
+          "doi": "https://doi.org/10.1186/s13104-015-1755-y",
+          "title": "Perceptions of pre-clerkship medical students and academic advisors about sleep deprivation and its relationship to academic performance: a cross-sectional perspective from Saudi Arabia",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W2108741932",
+          "doi": null,
+          "title": "Incidence of sleep deprivation and its relation with academic performance of undergraduate students of Karachi.",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W4402367515",
+          "doi": "https://doi.org/10.21203/rs.3.rs-5045345/v1",
+          "title": "The Relationship Between Sleep Deprivation, Cognitive Function, and Academic Performance among Medical Students: A Cross-sectional Study",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4408105506",
+          "doi": "https://doi.org/10.11648/j.sjedu.20251301.14",
+          "title": "Relating Decision-Making Styles, Examination Questions Types, Sleep Deprivation and Academic Performance of College Students in Tanzania",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4413473342",
+          "doi": "https://doi.org/10.36948/ijfmr.2025.v07i04.54202",
+          "title": "A Study to Assess the Sleep Deprivation and Its Impact on Academic Performance among Nursing Students of Selected Nursing Colleges of the City",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7215448426",
+          "doi": null,
+          "title": "THE RELATIONSHIP BETWEEN SLEEP DEPRIVATION AND ACADEMIC PERFORMANCE AMONG THE GRADE 12 HUMMANITIES AND SOCIAL SCIENCES AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4410019257",
+          "doi": "https://doi.org/10.1371/journal.pone.0321048",
+          "title": "The influence of after-school tutoring on the mental health of middle school students: A mediating effect test based on sleep deprivation and academic performance",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4409504352",
+          "doi": "https://doi.org/10.63666/ejsmr.1694-9013.1.i.2025.26",
+          "title": "The Impact of Sleep Deprivation on Academic Performance Among Medical Students at Central Asian International Medical University, Jalal-Abad, Kyrgyzstan",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7238780548",
+          "doi": "https://doi.org/10.5281/zenodo.24460522",
+          "title": "SLEEP QUALITY, SLEEP DEPRIVATION AND ACADEMIC PERFORMANCE AMONG MALE UNDERGRADUATE NURSING STUDENTS: AN ANALYTICAL CROSS-SECTIONAL STUDY",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7215134899",
+          "doi": null,
+          "title": "IMPACT OF SLEEP DEPRIVATION TOWARDS THE ACADEMIC PERFORMANCE OF GRADE 12 HUMANITIES AND SOCIAL SCIENCES STUDENTS AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7165392015",
+          "doi": "https://doi.org/10.5281/zenodo.20767400",
+          "title": "The Impact of Sleep Deprivation and Stimulant Use on Academic Performance and Mental Health Among Medical Students: An Integrative Review",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4362005652",
+          "doi": "https://doi.org/10.47611/jsrhs.v11i3.3308",
+          "title": "The Effects of Sleep Deprivation and the Consumption of Caffeine on High School Students’ Academic Performance in Surabaya, Indonesia",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7160827323",
+          "doi": "https://doi.org/10.4103/ijcm.ijcm_899_25",
+          "title": "Prevalence of Sleep Deprivation and its Associations with Depressive Symptoms, Academic Performance, and Sleep Hygiene among School-going Adolescents (12–18 Years) in Urban Delhi",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7215564884",
+          "doi": null,
+          "title": "THE EFFECTS OF SLEEP DEPRIVATION TOWARDS THE ACADEMIC PERFORMANCE OF GRADE 12 ACCOUNTANCY, BUSINESS, AND MANAGEMENT STUDENTS AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7215186648",
+          "doi": null,
+          "title": "FACTORS AFFECTING THE SLEEP DEPRIVATION AS PERCEIVED BY THE SELECTED GRADE 11 STEM STUDENTS AT GENERAL DE JESUS COLLEGE AND ITS EFFECT ON THEIR ACADEMIC PERFORMANCE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2044966761",
+          "doi": "https://doi.org/10.1016/j.smrv.2005.11.001",
+          "title": "Sleep loss, learning capacity and academic performance",
+          "publication_year": 2006
+        },
+        {
+          "id": "https://openalex.org/W3201888393",
+          "doi": null,
+          "title": "The Effects of Sleep Deprivation on the Cognitive Performance through the General Weighted Average (GWA) Of Medical Technology Students for the Academic Year 2020 - 2021 of the University Of Santo Tomas",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W7216821207",
+          "doi": null,
+          "title": "EXAMINING THE COMPLEX INTERACTIONS OF SLEEP DEPRIVATION, CAFFEINE INTAKE, STRESS, AND RESILIENCE ON COGNITIVE PERFORMANCE AND ACADEMIC SUCCESS AMONG COLLEGE STUDENTS DURING HIGH-STAKES EXAMS",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2131488461",
+          "doi": "https://doi.org/10.1016/j.jpsychires.2012.09.008",
+          "title": "The interaction between sleep quality and academic performance",
+          "publication_year": 2012
+        },
+        {
+          "id": "https://openalex.org/W2933239908",
+          "doi": "https://doi.org/10.7759/cureus.4357",
+          "title": "Impact of Poor Sleep Quality on the Academic Performance of Medical Students",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2150740689",
+          "doi": "https://doi.org/10.3109/07420528.2011.606518",
+          "title": "Sleep and Academic Performance in Undergraduates: A Multi-measure, Multi-predictor Approach",
+          "publication_year": 2011
+        },
+        {
+          "id": "https://openalex.org/W1925423442",
+          "doi": "https://doi.org/10.2147/ndt.a930",
+          "title": "Sleep deprivation: Impact on cognitive performance",
+          "publication_year": 2007
+        },
+        {
+          "id": "https://openalex.org/W2607201770",
+          "doi": "https://doi.org/10.1007/s41105-017-0099-5",
+          "title": "Effects of sleep deprivation on cognitive and physical performance in university students",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2009291882",
+          "doi": "https://doi.org/10.1076/brhm.32.2.263.1359",
+          "title": "The Relationships between Sleep-Wake Cycle and Academic Performance in Medical Students",
+          "publication_year": 2001
+        },
+        {
+          "id": "https://openalex.org/W4391839840",
+          "doi": "https://doi.org/10.36948/ijfmr.2024.v06i01.13443",
+          "title": "Influence of Sleep Deprivation on Cognitive Performance",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2129455700",
+          "doi": "https://doi.org/10.1080/87568225.2010.509245",
+          "title": "Sleep Quality and Academic Performance in University Students: A Wake-Up Call for College Psychologists",
+          "publication_year": 2010
+        },
+        {
+          "id": "https://openalex.org/W1765940783",
+          "doi": "https://doi.org/10.1093/sleep/19.4.318",
+          "title": "Effects of Sleep Deprivation on Performance: A Meta-Analysis",
+          "publication_year": 1996
+        },
+        {
+          "id": "https://openalex.org/W2169425412",
+          "doi": "https://doi.org/10.5665/sleep.4174",
+          "title": "The Effect of One Night's Sleep Deprivation on Adolescent Neurobehavioral Performance",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W3132860437",
+          "doi": "https://doi.org/10.34256/ajir2115",
+          "title": "The Correlation of Sleep and Academic Performance",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W2926114645",
+          "doi": null,
+          "title": "The Effects of Sleep Deprivation on Online University Students' Performance",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W3130391353",
+          "doi": "https://doi.org/10.1186/s12909-021-02544-8",
+          "title": "Sleepiness, sleep deprivation, quality of life, mental symptoms and perception of academic environment in medical students",
+          "publication_year": 2021
+        }
+      ]
+    },
+    {
+      "search": "academic performance sleep deprivation",
+      "size": 20,
+      "page": 1,
+      "status": 200,
+      "ms": 1052,
+      "results": [
+        {
+          "id": "https://openalex.org/W7161540182",
+          "doi": "https://doi.org/10.5281/zenodo.20265134",
+          "title": "Sleep Deprivation and Academic Performance",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4363678534",
+          "doi": "https://doi.org/10.1007/s41105-023-00457-1",
+          "title": "Sleep quality and sleep deprivation: relationship with academic performance in university students during examination period",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7215483092",
+          "doi": null,
+          "title": "Sleep Deprivation and its Effect on Academic Performance",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W4409447903",
+          "doi": "https://doi.org/10.36948/ijfmr.2025.v07i02.41260",
+          "title": "A Study On Sleep Deprivation And Academic Performance Of College Students",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W656945017",
+          "doi": "https://doi.org/10.1016/j.jtumed.2015.05.003",
+          "title": "Daytime sleepiness and chronic sleep deprivation effects on academic performance among the Sudanese medical students",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W7215510256",
+          "doi": null,
+          "title": "Relationship between sleep deprivation and academic performance of university students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7104842316",
+          "doi": "https://doi.org/10.5281/zenodo.17579876",
+          "title": "THE EFFECT OF SLEEP DEPRIVATION IN STUDENTS AND ITS ROLE IN ACADEMIC PERFORMANCE",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7128178325",
+          "doi": "https://doi.org/10.6084/m9.figshare.31288537",
+          "title": "The Impact of Sleep Deprivation on Academic Performance and Mental Health in Adolescents",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4322012400",
+          "doi": "https://doi.org/10.53350/pjmhs2023171289",
+          "title": "Impact of Sleep Deprivation on Academic Performance of Nursing Students at CMH, Lahore",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W3171745449",
+          "doi": null,
+          "title": "The Effects Of Sleep Deprivation Towards The Academic Performance Of Ustp-Oroquieta Students",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W7139090287",
+          "doi": "https://doi.org/10.17605/osf.io/hsfa9",
+          "title": "Sleep Deprivation and Academic Performance Among High School Students",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7169799770",
+          "doi": "https://doi.org/10.67440/ahj.v21i3s.1024",
+          "title": "Adolescent Sleep Deprivation Effects on Cognitive Performance and Academic Achievement Levels",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4405331795",
+          "doi": "https://doi.org/10.31764/ijeca.v7i2.24217",
+          "title": "Sleep Deprivation among Malaysian Students and the Impacts on Their Academic Performances: A Case Study",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4409829867",
+          "doi": "https://doi.org/10.70437/jedu.v2i2.18",
+          "title": "The Negative Impact of Sleep Deprivation on Students' Academic Performance",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7203899020",
+          "doi": "https://doi.org/10.5281/zenodo.22028298",
+          "title": "THE IMPACT OF SLEEP DEPRIVATION ON NURSING STUDENTS' ACADEMIC PERFORMANCE",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W300943489",
+          "doi": null,
+          "title": "The Impact of Sleep Deprivation on High School Academic Performance",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W2182712355",
+          "doi": null,
+          "title": "Sleep Deprivation and Academic Performance of Students in the Collage of Nursing at King Saud University",
+          "publication_year": 2013
+        },
+        {
+          "id": "https://openalex.org/W7225869079",
+          "doi": "https://doi.org/10.5281/zenodo.24149477",
+          "title": "The Price of Sleepless Nights: Sleep Deprivation and Academic Performance in Medical Students",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W3013088774",
+          "doi": "https://doi.org/10.5455/jpma.16468",
+          "title": "Factors associated with sleep deprivation and their impact on academic performance of hostelites of twin cities of Pakistan",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W7217952768",
+          "doi": null,
+          "title": "THE EFFECT OF SLEEP DEPRIVATION ON ACADEMIC PERFORMANCE AND MOTIVATION AMONG UNIVERSITY STUDENTS IN PESHAWAR",
+          "publication_year": 2025
+        }
+      ]
+    },
+    {
+      "search": "academic performance sleep deprivation",
+      "size": 20,
+      "page": 2,
+      "status": 200,
+      "ms": 1433,
+      "results": [
+        {
+          "id": "https://openalex.org/W4411083970",
+          "doi": "https://doi.org/10.70944/jhtw.v2i1.1597",
+          "title": "Effect of Sleep Deprivation on Academic Performance Among Wellness Students at Universiti Malaysia Kelantan",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4399398542",
+          "doi": "https://doi.org/10.46254/an14.20240416",
+          "title": "Multivariate Regression Analysis of Sleep Deprivation Through Academic Performance of Architecture Students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7221167657",
+          "doi": "https://doi.org/10.47191/ijcsrr/v9-i10-06",
+          "title": "Predictive Effects of Sleep Deprivation on the Academic Performance of Grade 12 General Academic Strand Learners",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2975090479",
+          "doi": "https://doi.org/10.5539/gjhs.v11n11p168",
+          "title": "Sleep Deprivation and Academic Performance of Nursing Students in a Tertiary Institution in Cross River State, Nigeria",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W4319781576",
+          "doi": "https://doi.org/10.37867/te140319",
+          "title": "AN ANALYTICAL STUDY TO ASSESS THE IMPACT OF SLEEP DEPRIVATION AND DEPRESSION ON ACADEMIC PERFORMANCE OF UNIVERSITY STUDENTS",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7213392556",
+          "doi": "https://doi.org/10.67203/gjhrr.2021.mutwq2xw",
+          "title": "EFFECT OF SLEEP DEPRIVATION, STRESS AND BURNOUT ON ACADEMIC PERFORMANCE OF UNDERGRADUATES STUDENTS OF BENUE STATE UNIVERSITY",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4213390061",
+          "doi": "https://doi.org/10.2991/assehr.k.220203.040",
+          "title": "The Relationship of Sleep Deprivation with the Poor Academic Performance and Adolescents’ Mental Health: A Review of Neuroscience Perspective",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7211975239",
+          "doi": "https://doi.org/10.5281/zenodo.22653103",
+          "title": "To Study the Effect of Sleep Deprivation on the Academic Performance and Cognitive Behaviour on Medical Students of Jammu Region",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7225057063",
+          "doi": "https://doi.org/10.21608/ejhc.2026.537572",
+          "title": "Impact of Sleep deprivation on academic performance and clinical practice among nursing students at king Abdulaziz University",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2184944358",
+          "doi": "https://doi.org/10.1186/s13104-015-1755-y",
+          "title": "Perceptions of pre-clerkship medical students and academic advisors about sleep deprivation and its relationship to academic performance: a cross-sectional perspective from Saudi Arabia",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W2108741932",
+          "doi": null,
+          "title": "Incidence of sleep deprivation and its relation with academic performance of undergraduate students of Karachi.",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W4402367515",
+          "doi": "https://doi.org/10.21203/rs.3.rs-5045345/v1",
+          "title": "The Relationship Between Sleep Deprivation, Cognitive Function, and Academic Performance among Medical Students: A Cross-sectional Study",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4408105506",
+          "doi": "https://doi.org/10.11648/j.sjedu.20251301.14",
+          "title": "Relating Decision-Making Styles, Examination Questions Types, Sleep Deprivation and Academic Performance of College Students in Tanzania",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4413473342",
+          "doi": "https://doi.org/10.36948/ijfmr.2025.v07i04.54202",
+          "title": "A Study to Assess the Sleep Deprivation and Its Impact on Academic Performance among Nursing Students of Selected Nursing Colleges of the City",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7215448426",
+          "doi": null,
+          "title": "THE RELATIONSHIP BETWEEN SLEEP DEPRIVATION AND ACADEMIC PERFORMANCE AMONG THE GRADE 12 HUMMANITIES AND SOCIAL SCIENCES AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4410019257",
+          "doi": "https://doi.org/10.1371/journal.pone.0321048",
+          "title": "The influence of after-school tutoring on the mental health of middle school students: A mediating effect test based on sleep deprivation and academic performance",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4409504352",
+          "doi": "https://doi.org/10.63666/ejsmr.1694-9013.1.i.2025.26",
+          "title": "The Impact of Sleep Deprivation on Academic Performance Among Medical Students at Central Asian International Medical University, Jalal-Abad, Kyrgyzstan",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7238780548",
+          "doi": "https://doi.org/10.5281/zenodo.24460522",
+          "title": "SLEEP QUALITY, SLEEP DEPRIVATION AND ACADEMIC PERFORMANCE AMONG MALE UNDERGRADUATE NURSING STUDENTS: AN ANALYTICAL CROSS-SECTIONAL STUDY",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7215134899",
+          "doi": null,
+          "title": "IMPACT OF SLEEP DEPRIVATION TOWARDS THE ACADEMIC PERFORMANCE OF GRADE 12 HUMANITIES AND SOCIAL SCIENCES STUDENTS AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7165392015",
+          "doi": "https://doi.org/10.5281/zenodo.20767400",
+          "title": "The Impact of Sleep Deprivation and Stimulant Use on Academic Performance and Mental Health Among Medical Students: An Integrative Review",
+          "publication_year": 2026
+        }
+      ]
+    },
+    {
+      "search": "academic performance sleep deprivation",
+      "size": 20,
+      "page": 3,
+      "status": 429,
+      "ms": 58
+    },
+    {
+      "search": "academic performance sleep deprivation",
+      "size": 20,
+      "page": 3,
+      "status": 429,
+      "ms": 123
+    },
+    {
+      "search": "academic performance sleep deprivation",
+      "size": 20,
+      "page": 3,
+      "status": 200,
+      "ms": 1141,
+      "results": [
+        {
+          "id": "https://openalex.org/W4362005652",
+          "doi": "https://doi.org/10.47611/jsrhs.v11i3.3308",
+          "title": "The Effects of Sleep Deprivation and the Consumption of Caffeine on High School Students’ Academic Performance in Surabaya, Indonesia",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7160827323",
+          "doi": "https://doi.org/10.4103/ijcm.ijcm_899_25",
+          "title": "Prevalence of Sleep Deprivation and its Associations with Depressive Symptoms, Academic Performance, and Sleep Hygiene among School-going Adolescents (12–18 Years) in Urban Delhi",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7215564884",
+          "doi": null,
+          "title": "THE EFFECTS OF SLEEP DEPRIVATION TOWARDS THE ACADEMIC PERFORMANCE OF GRADE 12 ACCOUNTANCY, BUSINESS, AND MANAGEMENT STUDENTS AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7215186648",
+          "doi": null,
+          "title": "FACTORS AFFECTING THE SLEEP DEPRIVATION AS PERCEIVED BY THE SELECTED GRADE 11 STEM STUDENTS AT GENERAL DE JESUS COLLEGE AND ITS EFFECT ON THEIR ACADEMIC PERFORMANCE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2044966761",
+          "doi": "https://doi.org/10.1016/j.smrv.2005.11.001",
+          "title": "Sleep loss, learning capacity and academic performance",
+          "publication_year": 2006
+        },
+        {
+          "id": "https://openalex.org/W3201888393",
+          "doi": null,
+          "title": "The Effects of Sleep Deprivation on the Cognitive Performance through the General Weighted Average (GWA) Of Medical Technology Students for the Academic Year 2020 - 2021 of the University Of Santo Tomas",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W7216821207",
+          "doi": null,
+          "title": "EXAMINING THE COMPLEX INTERACTIONS OF SLEEP DEPRIVATION, CAFFEINE INTAKE, STRESS, AND RESILIENCE ON COGNITIVE PERFORMANCE AND ACADEMIC SUCCESS AMONG COLLEGE STUDENTS DURING HIGH-STAKES EXAMS",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2131488461",
+          "doi": "https://doi.org/10.1016/j.jpsychires.2012.09.008",
+          "title": "The interaction between sleep quality and academic performance",
+          "publication_year": 2012
+        },
+        {
+          "id": "https://openalex.org/W2933239908",
+          "doi": "https://doi.org/10.7759/cureus.4357",
+          "title": "Impact of Poor Sleep Quality on the Academic Performance of Medical Students",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2150740689",
+          "doi": "https://doi.org/10.3109/07420528.2011.606518",
+          "title": "Sleep and Academic Performance in Undergraduates: A Multi-measure, Multi-predictor Approach",
+          "publication_year": 2011
+        },
+        {
+          "id": "https://openalex.org/W1925423442",
+          "doi": "https://doi.org/10.2147/ndt.a930",
+          "title": "Sleep deprivation: Impact on cognitive performance",
+          "publication_year": 2007
+        },
+        {
+          "id": "https://openalex.org/W2607201770",
+          "doi": "https://doi.org/10.1007/s41105-017-0099-5",
+          "title": "Effects of sleep deprivation on cognitive and physical performance in university students",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2009291882",
+          "doi": "https://doi.org/10.1076/brhm.32.2.263.1359",
+          "title": "The Relationships between Sleep-Wake Cycle and Academic Performance in Medical Students",
+          "publication_year": 2001
+        },
+        {
+          "id": "https://openalex.org/W4391839840",
+          "doi": "https://doi.org/10.36948/ijfmr.2024.v06i01.13443",
+          "title": "Influence of Sleep Deprivation on Cognitive Performance",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2129455700",
+          "doi": "https://doi.org/10.1080/87568225.2010.509245",
+          "title": "Sleep Quality and Academic Performance in University Students: A Wake-Up Call for College Psychologists",
+          "publication_year": 2010
+        },
+        {
+          "id": "https://openalex.org/W1765940783",
+          "doi": "https://doi.org/10.1093/sleep/19.4.318",
+          "title": "Effects of Sleep Deprivation on Performance: A Meta-Analysis",
+          "publication_year": 1996
+        },
+        {
+          "id": "https://openalex.org/W2169425412",
+          "doi": "https://doi.org/10.5665/sleep.4174",
+          "title": "The Effect of One Night's Sleep Deprivation on Adolescent Neurobehavioral Performance",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W3132860437",
+          "doi": "https://doi.org/10.34256/ajir2115",
+          "title": "The Correlation of Sleep and Academic Performance",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W2926114645",
+          "doi": null,
+          "title": "The Effects of Sleep Deprivation on Online University Students' Performance",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W3130391353",
+          "doi": "https://doi.org/10.1186/s12909-021-02544-8",
+          "title": "Sleepiness, sleep deprivation, quality of life, mental symptoms and perception of academic environment in medical students",
+          "publication_year": 2021
+        }
+      ]
+    },
+    {
+      "search": "academic achievement sleep deprivation",
+      "size": 20,
+      "page": 1,
+      "status": 200,
+      "ms": 1354,
+      "results": [
+        {
+          "id": "https://openalex.org/W111735387",
+          "doi": null,
+          "title": "Academic Achievement Correlated to Stress, Depression, and Sleep Deprivation in Medical Students",
+          "publication_year": 2010
+        },
+        {
+          "id": "https://openalex.org/W7169799770",
+          "doi": "https://doi.org/10.67440/ahj.v21i3s.1024",
+          "title": "Adolescent Sleep Deprivation Effects on Cognitive Performance and Academic Achievement Levels",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7217334688",
+          "doi": null,
+          "title": "CAUSES AND EFFECTS OF SLEEP DEPRIVATION ON THE ACADEMIC ACHIEVEMENT OF SENIOR HIGH SCHOOL STUDENTS",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4416047027",
+          "doi": "https://doi.org/10.29408/jel.v11i4.32075",
+          "title": "How sleep deprivation and academic stress shape statistical achievement: Evidence of academic resilience in undergraduate learners",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W2044966761",
+          "doi": "https://doi.org/10.1016/j.smrv.2005.11.001",
+          "title": "Sleep loss, learning capacity and academic performance",
+          "publication_year": 2006
+        },
+        {
+          "id": "https://openalex.org/W2150740689",
+          "doi": "https://doi.org/10.3109/07420528.2011.606518",
+          "title": "Sleep and Academic Performance in Undergraduates: A Multi-measure, Multi-predictor Approach",
+          "publication_year": 2011
+        },
+        {
+          "id": "https://openalex.org/W4409447903",
+          "doi": "https://doi.org/10.36948/ijfmr.2025.v07i02.41260",
+          "title": "A Study On Sleep Deprivation And Academic Performance Of College Students",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7204876555",
+          "doi": "https://doi.org/10.51137/wrp.ijarbm.1056",
+          "title": "Adolescent Sleep Deprivation and Academic Outcomes: A Systematic Review",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7215510256",
+          "doi": null,
+          "title": "Relationship between sleep deprivation and academic performance of university students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7104842316",
+          "doi": "https://doi.org/10.5281/zenodo.17579876",
+          "title": "THE EFFECT OF SLEEP DEPRIVATION IN STUDENTS AND ITS ROLE IN ACADEMIC PERFORMANCE",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4405331795",
+          "doi": "https://doi.org/10.31764/ijeca.v7i2.24217",
+          "title": "Sleep Deprivation among Malaysian Students and the Impacts on Their Academic Performances: A Case Study",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4363678534",
+          "doi": "https://doi.org/10.1007/s41105-023-00457-1",
+          "title": "Sleep quality and sleep deprivation: relationship with academic performance in university students during examination period",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7216839510",
+          "doi": null,
+          "title": "SLEEPLESS MINDS: EXAMINING THE ACADEMIC AND BEHAVIORAL IMPACT OF SLEEP DEPRIVATION IN UNIVERSITY STUDENTS",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7217952768",
+          "doi": null,
+          "title": "THE EFFECT OF SLEEP DEPRIVATION ON ACADEMIC PERFORMANCE AND MOTIVATION AMONG UNIVERSITY STUDENTS IN PESHAWAR",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W3024810966",
+          "doi": "https://doi.org/10.1016/j.smrv.2020.101333",
+          "title": "Sleep disruption in medicine students and its relationship with impaired academic performance: A systematic review and meta-analysis",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W4413680555",
+          "doi": "https://doi.org/10.7759/cureus.91044",
+          "title": "Impact of Sleep Deprivation on Cognition and Academic Scores: A Three-Month Longitudinal Study Among Indian Medical Students",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W2805505964",
+          "doi": null,
+          "title": "How Does Pre-Sleep Usage of LED Screen Technology Affect Sleeping Behavior and Academic Achievement?",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W7225869079",
+          "doi": "https://doi.org/10.5281/zenodo.24149477",
+          "title": "The Price of Sleepless Nights: Sleep Deprivation and Academic Performance in Medical Students",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2767950153",
+          "doi": null,
+          "title": "Effects of Sleep Deprivation in Children and Adolescents",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W3092278164",
+          "doi": "https://doi.org/10.1007/s11325-020-02188-w",
+          "title": "Sleep quality, sleep latency, and sleep duration: a national comparative study of university students in Jordan",
+          "publication_year": 2020
+        }
+      ]
+    },
+    {
+      "search": "academic performance insufficient sleep",
+      "size": 20,
+      "page": 1,
+      "status": 429,
+      "ms": 58
+    },
+    {
+      "search": "academic performance insufficient sleep",
+      "size": 20,
+      "page": 1,
+      "status": 429,
+      "ms": 100
+    },
+    {
+      "search": "academic performance insufficient sleep",
+      "size": 20,
+      "page": 1,
+      "status": 429,
+      "ms": 84
+    },
+    {
+      "time": "2026-12-25T01:35:15.690Z",
+      "search": "academic performance insufficient sleep",
+      "size": 20,
+      "page": 1,
+      "status": 429,
+      "ms": 155
+    },
+    {
+      "time": "2026-12-25T01:35:31.562Z",
+      "search": "academic performance insufficient sleep",
+      "size": 20,
+      "page": 1,
+      "status": 200,
+      "ms": 861,
+      "results": [
+        {
+          "id": "https://openalex.org/W2038544964",
+          "doi": "https://doi.org/10.5664/jcsm.4368",
+          "title": "Academic Performance among Adolescents with Behaviorally Induced Insufficient Sleep Syndrome",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W3029093896",
+          "doi": "https://doi.org/10.1093/sleep/zsaa056.988",
+          "title": "Prevalence Of Insufficient Sleep Duration And Consequences On Daytime Sleepiness, Mood And Academic Performance In Thai Adolescents",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W4403991020",
+          "doi": "https://doi.org/10.3389/fpsyg.2024.1494456",
+          "title": "Mood states of active and insufficiently active adolescents related to sleep quality, gender, academic performance and guidelines for the post-COVID-19 scenario",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2618276008",
+          "doi": "https://doi.org/10.23736/s0026-4946.17.04914-3",
+          "title": "Insufficient sleep in adolescents: causes and consequences",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2138376517",
+          "doi": "https://doi.org/10.1055/s-2002-23157",
+          "title": "Association of Sleep and Academic Performance",
+          "publication_year": 2002
+        },
+        {
+          "id": "https://openalex.org/W2136956852",
+          "doi": "https://doi.org/10.1080/07448481.2010.483708",
+          "title": "The Prevalence of Sleep Disorders in College Students: Impact on Academic Performance",
+          "publication_year": 2010
+        },
+        {
+          "id": "https://openalex.org/W2125253602",
+          "doi": "https://doi.org/10.3109/0142159x.2012.656749",
+          "title": "Sleep disorder among medical students: Relationship to their academic performance",
+          "publication_year": 2012
+        },
+        {
+          "id": "https://openalex.org/W2059322516",
+          "doi": "https://doi.org/10.1111/j.1479-8425.2008.00353.x",
+          "title": "Adolescent sleep and working memory performance",
+          "publication_year": 2008
+        },
+        {
+          "id": "https://openalex.org/W4363678534",
+          "doi": "https://doi.org/10.1007/s41105-023-00457-1",
+          "title": "Sleep quality and sleep deprivation: relationship with academic performance in university students during examination period",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W2964930710",
+          "doi": "https://doi.org/10.5455/annalsmedres.2019.05.265",
+          "title": "The effect of sleep quality on academic performance",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W1994613043",
+          "doi": "https://doi.org/10.1080/07448481.1986.9938970",
+          "title": "Delayed Sleep and Sleep Loss in University Students",
+          "publication_year": 1986
+        },
+        {
+          "id": "https://openalex.org/W2312901730",
+          "doi": "https://doi.org/10.4328/jcam.2728",
+          "title": "Effects of sleep hygiene education on subjective sleep quality and academic performance",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W2609282285",
+          "doi": "https://doi.org/10.1093/sleepj/zsx050.1204",
+          "title": "SLEEP DIFFICULTIES ASSOCIATED WITH ACADEMIC PERFORMANCE IN STUDENT ATHLETES",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2129196981",
+          "doi": "https://doi.org/10.1186/1472-6920-12-61",
+          "title": "The relationship between sleep and wake habits and academic performance in medical students: a cross-sectional study",
+          "publication_year": 2012
+        },
+        {
+          "id": "https://openalex.org/W2373204481",
+          "doi": null,
+          "title": "Academic performance and sleep status in pupils in Guangzhou",
+          "publication_year": 2013
+        },
+        {
+          "id": "https://openalex.org/W1565920904",
+          "doi": "https://doi.org/10.1093/sleep/30.12.1698",
+          "title": "Sleep Disordered Breathing And Daytime Sleepiness Are Associated With Poor Academic Performance In Teenagers. A Study Using The Pediatric Daytime Sleepiness Scale (PDSS)",
+          "publication_year": 2007
+        },
+        {
+          "id": "https://openalex.org/W3024810966",
+          "doi": "https://doi.org/10.1016/j.smrv.2020.101333",
+          "title": "Sleep disruption in medicine students and its relationship with impaired academic performance: A systematic review and meta-analysis",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W7122729227",
+          "doi": "https://doi.org/10.5220/0014109600004942",
+          "title": "The Relationship Between Sleep Quality, Sleep Duration and Students' Academic Performance",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W656945017",
+          "doi": "https://doi.org/10.1016/j.jtumed.2015.05.003",
+          "title": "Daytime sleepiness and chronic sleep deprivation effects on academic performance among the Sudanese medical students",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W1837433843",
+          "doi": "https://doi.org/10.1111/j.1750-8606.2010.00151.x",
+          "title": "Insufficient Sleep and the Socioeconomic Status Achievement Gap",
+          "publication_year": 2011
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T01:35:44.148Z",
+      "search": "(academic performance OR academic achievement) AND (sleep deprivation OR insufficient sleep)",
+      "size": 60,
+      "page": 1,
+      "status": 429,
+      "ms": 82
+    },
+    {
+      "time": "2026-12-25T01:35:59.266Z",
+      "search": "(academic performance OR academic achievement) AND (sleep deprivation OR insufficient sleep)",
+      "size": 60,
+      "page": 1,
+      "status": 429,
+      "ms": 108
+    },
+    {
+      "time": "2026-12-25T01:36:14.936Z",
+      "search": "(academic performance OR academic achievement) AND (sleep deprivation OR insufficient sleep)",
+      "size": 60,
+      "page": 1,
+      "status": 200,
+      "ms": 658,
+      "results": [
+        {
+          "id": "https://openalex.org/W2150740689",
+          "doi": "https://doi.org/10.3109/07420528.2011.606518",
+          "title": "Sleep and Academic Performance in Undergraduates: A Multi-measure, Multi-predictor Approach",
+          "publication_year": 2011
+        },
+        {
+          "id": "https://openalex.org/W4205190726",
+          "doi": "https://doi.org/10.1057/s41599-021-01031-1",
+          "title": "Effect of sleep and mood on academic performance—at interface of physiology, psychology, and education",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W3171807101",
+          "doi": "https://doi.org/10.3389/fpsyg.2021.672238",
+          "title": "Sleep, Well-Being and Academic Performance: A Study in a Singapore Residential College",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W2791006247",
+          "doi": "https://doi.org/10.1016/j.chc.2017.11.014",
+          "title": "Youth Screen Media Habits and Sleep: Sleep-Friendly Screen Behavior Recommendations for Clinicians, Educators, and Parents",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W4405366256",
+          "doi": "https://doi.org/10.58445/rars.2053",
+          "title": "Biological Relationships Between Sleep, Stress, Performance, and Productivity",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7204093892",
+          "doi": "https://doi.org/10.3390/clockssleep8030050",
+          "title": "Evidence on Sleep and Academic Achievement in First-Year University Students: A Scoping Review",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2136442758",
+          "doi": "https://doi.org/10.4278/ajhp.120518-quan-265",
+          "title": "Associations between Healthy Lifestyle Behaviors and Academic Performance in U.S. Undergraduates: A Secondary Analysis of the American College Health Association's National College Health Assessment II",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W4411045990",
+          "doi": "https://doi.org/10.61838/ijbmc.v12i3.1005",
+          "title": "More Sleep, More Wins: The Science Behind Rest and Peak Performance",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7128212978",
+          "doi": "https://doi.org/10.25215/1105731405.15",
+          "title": "SLEEP, BRAIN FUNCTION, AND ACADEMIC PERFORMANCE",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W2754709319",
+          "doi": "https://doi.org/10.7861/clinmedicine.17-5-424",
+          "title": "Sleep in adolescents and young adults",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2170276331",
+          "doi": "https://doi.org/10.1146/annurev-publhealth-031914-122838",
+          "title": "Sleep as a Potential Fundamental Contributor to Disparities in Cardiovascular Health",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W4306157861",
+          "doi": "https://doi.org/10.36347/sjams.2022.v10i10.011",
+          "title": "Sleep, Sleep Deprivation, Sleeplessness and their Effect on Society",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4324311354",
+          "doi": "https://doi.org/10.1371/journal.pone.0282085",
+          "title": "Better sleep, better life? testing the role of sleep on quality of life",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W2143887637",
+          "doi": "https://doi.org/10.5772/58735",
+          "title": "Sleep and Cognition",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W7126018579",
+          "doi": "https://doi.org/10.5937/atavpa25198g",
+          "title": "The impact of sleep on sports performance: Consequences of sleep deprivation and optimization strategies",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4376454885",
+          "doi": "https://doi.org/10.20884/1.mhj.2022.2.1.7820",
+          "title": "REVIEW SLEEP AND SLEEP DEPRIVATION",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4408645268",
+          "doi": "https://doi.org/10.9790/1959-04477881",
+          "title": "Influence of Sleep in Academic Performance – An Integrated Review of Literature",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W4415656688",
+          "doi": "https://doi.org/10.3390/jcm14217606",
+          "title": "Sleep and Athletic Performance: A Multidimensional Review of Physiological and Molecular Mechanisms",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4281630056",
+          "doi": "https://doi.org/10.7554/elife.69308",
+          "title": "Sleep-dependent upscaled excitability, saturated neuroplasticity, and modulated cognition in the human brain",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4290932408",
+          "doi": "https://doi.org/10.1146/annurev-psych-032620-034127",
+          "title": "Understanding the Need for Sleep to Improve Cognition",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W3197525651",
+          "doi": "https://doi.org/10.1186/s12966-021-01183-y",
+          "title": "Covid-19 lockdown: Ethnic differences in children’s self-reported physical activity and the importance of leaving the home environment; a longitudinal and cross-sectional study from the Born in Bradford birth cohort study",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W2494085609",
+          "doi": "https://doi.org/10.1016/j.smrv.2016.07.006",
+          "title": "Positive affect and sleep: A systematic review",
+          "publication_year": 2016
+        },
+        {
+          "id": "https://openalex.org/W2885727872",
+          "doi": "https://doi.org/10.1016/j.jped.2018.07.007",
+          "title": "Is a lack of sleep harming adolescents’ academic prospects in the digital age?",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W7244112358",
+          "doi": "https://doi.org/10.5281/zenodo.24869414",
+          "title": "Sleep and Memory Dynamics: A Literature Review of Sleep-Dependent Memory Consolidation and Sleep Deprivation",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W3087085224",
+          "doi": "https://doi.org/10.1590/1806-9282.66.s2.143",
+          "title": "Sleep and immunity in times of COVID-19",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W4366757798",
+          "doi": "https://doi.org/10.59231/sari7570",
+          "title": "Ian Oswald’s Theory of Sleep as Strategy for Promoting Excellent Students’ Academic Performance",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W2165852079",
+          "doi": "https://doi.org/10.2147/ijgm.s11557",
+          "title": "Sleep and its importance in adolescence and in common adolescent somatic and psychiatric conditions",
+          "publication_year": 2011
+        },
+        {
+          "id": "https://openalex.org/W7130313028",
+          "doi": "https://doi.org/10.58445/rars.3656",
+          "title": "Sleep and Its Effects on Cognitive Function and Task Performance",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4286433669",
+          "doi": "https://doi.org/10.3390/nu14142998",
+          "title": "Mediterranean Diet on Sleep: A Health Alliance",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4400772569",
+          "doi": "https://doi.org/10.1515/biol-2022-0910",
+          "title": "Gut microbiota and sleep: Interaction mechanisms and therapeutic prospects",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4286215406",
+          "doi": "https://doi.org/10.1177/19417381221108732",
+          "title": "Sleep and the Young Athlete",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4322743741",
+          "doi": "https://doi.org/10.1016/j.neubiorev.2023.105114",
+          "title": "Beyond sleep: A multidimensional model of chronotype",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W3003965696",
+          "doi": "https://doi.org/10.3389/fpsyg.2020.00045",
+          "title": "Sleep and Organizational Behavior: Implications for Workplace Productivity and Safety",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W4313397896",
+          "doi": "https://doi.org/10.1016/j.smrv.2022.101742",
+          "title": "Digital media use and sleep in late adolescence and young adulthood: A systematic review",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7203470217",
+          "doi": "https://doi.org/10.23900/artefactum.v25i6.3654",
+          "title": "SLEEP TO LEARN: RELATIONSHIPS BETWEEN SLEEP, ATTENTION, MEMORY, AND SCHOOL PERFORMANCE IN CHILDHOOD AND ADOLESCENCE",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2557932096",
+          "doi": "https://doi.org/10.1016/j.nbscr.2016.11.003",
+          "title": "The role of sleep in recovery following ischemic stroke: A review of human and animal data",
+          "publication_year": 2016
+        },
+        {
+          "id": "https://openalex.org/W3114926724",
+          "doi": "https://doi.org/10.1002/nop2.749",
+          "title": "Mental health shame, self‐compassion and sleep in UK nursing students: Complete mediation of self‐compassion in sleep and mental health",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W4225260837",
+          "doi": "https://doi.org/10.3390/ijms23095028",
+          "title": "When the Locus Coeruleus Speaks Up in Sleep: Recent Insights, Emerging Perspectives",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4220786635",
+          "doi": "https://doi.org/10.3390/ijerph19063497",
+          "title": "Time to Sleep?—A Review of the Impact of the COVID-19 Pandemic on Sleep and Mental Health",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4411302893",
+          "doi": "https://doi.org/10.58578/kijst.v2i2.6248",
+          "title": "The Effects of Sleep Deprivation on Mental and Physical Health",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4414841840",
+          "doi": "https://doi.org/10.70251/hyjr2348.35541548",
+          "title": "The Correlation Between Sleep and Academic Performance: A Literature Review",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W2508243239",
+          "doi": "https://doi.org/10.1158/1940-6207.capr-16-0092",
+          "title": "Sleep and Breathing … and Cancer?",
+          "publication_year": 2016
+        },
+        {
+          "id": "https://openalex.org/W3122444388",
+          "doi": "https://doi.org/10.1016/j.smrv.2021.101426",
+          "title": "Daily associations between sleep and physical activity: A systematic review and meta-analysis",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4292241887",
+          "doi": "https://doi.org/10.1016/j.smrv.2022.101670",
+          "title": "Sleep and Affect: A Conceptual Review",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4386499161",
+          "doi": "https://doi.org/10.1016/j.sleh.2023.07.016",
+          "title": "The importance of sleep regularity: a consensus statement of the National Sleep Foundation sleep timing and variability panel",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4405118962",
+          "doi": "https://doi.org/10.21275/sr211216124800",
+          "title": "Sleep and Adolescent Nursing Students",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4297458987",
+          "doi": "https://doi.org/10.1007/s11154-022-09755-4",
+          "title": "Sleep, testosterone and cortisol balance, and ageing men",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W2900196467",
+          "doi": "https://doi.org/10.1037/amp0000362",
+          "title": "Sleep and cardiovascular disease: Emerging opportunities for psychology.",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2035610337",
+          "doi": "https://doi.org/10.7790/ejap.v8i1.320",
+          "title": "Job stress, wellbeing, work-life balance and work-life conflict among Australian academics",
+          "publication_year": 2012
+        },
+        {
+          "id": "https://openalex.org/W4318168177",
+          "doi": "https://doi.org/10.1371/journal.pone.0280080",
+          "title": "Occupational burnout and chronic fatigue in the work of academic teachers–moderating role of selected health behaviours",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W2108379490",
+          "doi": "https://doi.org/10.5465/amj.2013.1063",
+          "title": "“You Wouldn’t Like Me When I’m Sleepy”: Leaders’ Sleep, Daily Abusive Supervision, and Work Unit Engagement",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W7140152260",
+          "doi": null,
+          "title": "Sleep Deprivation as a Factor in Social Cohesion",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2790562705",
+          "doi": "https://doi.org/10.3390/bs8020027",
+          "title": "Understanding the Role of Negative Emotions in Adult Learning and Achievement: A Social Functional Perspective",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W7250273852",
+          "doi": "https://doi.org/10.21203/rs.3.rs-10521891/v1",
+          "title": "Daily Physical Activity and Sleep in Students’ Academic Lives: Within- and Between-Person Associations with Motivation, Perceived Learning Performance, Academic Self-Concept, and Intrinsic Value",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4220791972",
+          "doi": "https://doi.org/10.53469/jssh.2022.4(03).11",
+          "title": "The Role of Sleep in Human Psychosocial Behavior",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W2604288166",
+          "doi": null,
+          "title": "POTENT SLEEP: THE CULTURAL POLITICS OF SLEEP",
+          "publication_year": 2006
+        },
+        {
+          "id": "https://openalex.org/W4363678534",
+          "doi": "https://doi.org/10.1007/s41105-023-00457-1",
+          "title": "Sleep quality and sleep deprivation: relationship with academic performance in university students during examination period",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W2208640424",
+          "doi": "https://doi.org/10.26481/dis.20151118jp",
+          "title": "Good night, sleep tight : performance and EEG measures in primary insomnia patients and during sleep deprivation in health volunteers",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W4321793428",
+          "doi": "https://doi.org/10.1016/j.pcad.2023.02.004",
+          "title": "Cardiovascular disease and lifestyle choices: Spotlight on circadian rhythms and sleep",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W2884258882",
+          "doi": "https://doi.org/10.1186/s12966-018-0691-3",
+          "title": "Health outcomes associated with reallocations of time between sleep, sedentary behaviour, and physical activity: a systematic scoping review of isotemporal substitution studies",
+          "publication_year": 2018
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T01:36:27.552Z",
+      "search": "academic performance sleep deprivation grades",
+      "size": 60,
+      "page": 1,
+      "status": 429,
+      "ms": 102
+    },
+    {
+      "time": "2026-12-25T01:36:44.106Z",
+      "search": "academic performance sleep deprivation grades",
+      "size": 60,
+      "page": 1,
+      "status": 200,
+      "ms": 1551,
+      "results": [
+        {
+          "id": "https://openalex.org/W7221167657",
+          "doi": "https://doi.org/10.47191/ijcsrr/v9-i10-06",
+          "title": "Predictive Effects of Sleep Deprivation on the Academic Performance of Grade 12 General Academic Strand Learners",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7215448426",
+          "doi": null,
+          "title": "THE RELATIONSHIP BETWEEN SLEEP DEPRIVATION AND ACADEMIC PERFORMANCE AMONG THE GRADE 12 HUMMANITIES AND SOCIAL SCIENCES AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7215134899",
+          "doi": null,
+          "title": "IMPACT OF SLEEP DEPRIVATION TOWARDS THE ACADEMIC PERFORMANCE OF GRADE 12 HUMANITIES AND SOCIAL SCIENCES STUDENTS AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7215564884",
+          "doi": null,
+          "title": "THE EFFECTS OF SLEEP DEPRIVATION TOWARDS THE ACADEMIC PERFORMANCE OF GRADE 12 ACCOUNTANCY, BUSINESS, AND MANAGEMENT STUDENTS AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7215186648",
+          "doi": null,
+          "title": "FACTORS AFFECTING THE SLEEP DEPRIVATION AS PERCEIVED BY THE SELECTED GRADE 11 STEM STUDENTS AT GENERAL DE JESUS COLLEGE AND ITS EFFECT ON THEIR ACADEMIC PERFORMANCE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2131488461",
+          "doi": "https://doi.org/10.1016/j.jpsychires.2012.09.008",
+          "title": "The interaction between sleep quality and academic performance",
+          "publication_year": 2012
+        },
+        {
+          "id": "https://openalex.org/W2933239908",
+          "doi": "https://doi.org/10.7759/cureus.4357",
+          "title": "Impact of Poor Sleep Quality on the Academic Performance of Medical Students",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2150740689",
+          "doi": "https://doi.org/10.3109/07420528.2011.606518",
+          "title": "Sleep and Academic Performance in Undergraduates: A Multi-measure, Multi-predictor Approach",
+          "publication_year": 2011
+        },
+        {
+          "id": "https://openalex.org/W4413992712",
+          "doi": "https://doi.org/10.69651/pijhss0403424",
+          "title": "The effect of sleep deprivation on the learning and academic performance of Grade 6 pupils [Epekto ng pagpupuyat sa pag-aaral at akademikong pagganap ng mga mag-aaral sa Grado 6]",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7215483092",
+          "doi": null,
+          "title": "Sleep Deprivation and its Effect on Academic Performance",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2129455700",
+          "doi": "https://doi.org/10.1080/87568225.2010.509245",
+          "title": "Sleep Quality and Academic Performance in University Students: A Wake-Up Call for College Psychologists",
+          "publication_year": 2010
+        },
+        {
+          "id": "https://openalex.org/W7104842316",
+          "doi": "https://doi.org/10.5281/zenodo.17579876",
+          "title": "THE EFFECT OF SLEEP DEPRIVATION IN STUDENTS AND ITS ROLE IN ACADEMIC PERFORMANCE",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W3132860437",
+          "doi": "https://doi.org/10.34256/ajir2115",
+          "title": "The Correlation of Sleep and Academic Performance",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3171745449",
+          "doi": null,
+          "title": "The Effects Of Sleep Deprivation Towards The Academic Performance Of Ustp-Oroquieta Students",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4405331795",
+          "doi": "https://doi.org/10.31764/ijeca.v7i2.24217",
+          "title": "Sleep Deprivation among Malaysian Students and the Impacts on Their Academic Performances: A Case Study",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2266020736",
+          "doi": "https://doi.org/10.15537/smj.2016.2.14288",
+          "title": "Sleep quantity, quality, and insomnia symptoms of medical students during clinical years: Relationship with stress and academic performance",
+          "publication_year": 2016
+        },
+        {
+          "id": "https://openalex.org/W2164027614",
+          "doi": "https://doi.org/10.1007/s11325-009-0255-5",
+          "title": "Sleep duration, wake/sleep symptoms, and academic performance in Hong Kong Secondary School Children",
+          "publication_year": 2009
+        },
+        {
+          "id": "https://openalex.org/W3024810966",
+          "doi": "https://doi.org/10.1016/j.smrv.2020.101333",
+          "title": "Sleep disruption in medicine students and its relationship with impaired academic performance: A systematic review and meta-analysis",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3013088774",
+          "doi": "https://doi.org/10.5455/jpma.16468",
+          "title": "Factors associated with sleep deprivation and their impact on academic performance of hostelites of twin cities of Pakistan",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W7204876555",
+          "doi": "https://doi.org/10.51137/wrp.ijarbm.1056",
+          "title": "Adolescent Sleep Deprivation and Academic Outcomes: A Systematic Review",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W656945017",
+          "doi": "https://doi.org/10.1016/j.jtumed.2015.05.003",
+          "title": "Daytime sleepiness and chronic sleep deprivation effects on academic performance among the Sudanese medical students",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W4399398542",
+          "doi": "https://doi.org/10.46254/an14.20240416",
+          "title": "Multivariate Regression Analysis of Sleep Deprivation Through Academic Performance of Architecture Students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7155187340",
+          "doi": "https://doi.org/10.36948/ijfmr.2026.v08i02.75420",
+          "title": "Sleepless Minds: The Impact of Sleep Deprivation on Cognitive Performance",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7211975239",
+          "doi": "https://doi.org/10.5281/zenodo.22653103",
+          "title": "To Study the Effect of Sleep Deprivation on the Academic Performance and Cognitive Behaviour on Medical Students of Jammu Region",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4388445297",
+          "doi": "https://doi.org/10.55524/ijirem.2021.8.1.5",
+          "title": "Academic Performance of Students Effect of Sleep Length",
+          "publication_year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4409447903",
+          "doi": "https://doi.org/10.36948/ijfmr.2025.v07i02.41260",
+          "title": "A Study On Sleep Deprivation And Academic Performance Of College Students",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W2184944358",
+          "doi": "https://doi.org/10.1186/s13104-015-1755-y",
+          "title": "Perceptions of pre-clerkship medical students and academic advisors about sleep deprivation and its relationship to academic performance: a cross-sectional perspective from Saudi Arabia",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W10611043",
+          "doi": "https://doi.org/10.1093/sleep/31.2.185",
+          "title": "Sleep-Wake Patterns and Sleep Disturbance among Hong Kong Chinese Adolescents",
+          "publication_year": 2008
+        },
+        {
+          "id": "https://openalex.org/W7203899020",
+          "doi": "https://doi.org/10.5281/zenodo.22028298",
+          "title": "THE IMPACT OF SLEEP DEPRIVATION ON NURSING STUDENTS' ACADEMIC PERFORMANCE",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2193249236",
+          "doi": "https://doi.org/10.5455/ijmsph.2016.17112015207",
+          "title": "Effect of sleep deprivation on the attitude and performance of medical students, Riyadh, Saudi Arabia",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W2400613232",
+          "doi": "https://doi.org/10.5688/ajpe79563",
+          "title": "Sleep Duration and Academic Performance Among Student Pharmacists",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W7215283503",
+          "doi": null,
+          "title": "EFFECTS OF SLEEP DEPRIVATION ON GRADE 12 STEM ACADEMIC ACHIEVERS AT GENERAL DE JESUS COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7128212978",
+          "doi": "https://doi.org/10.25215/1105731405.15",
+          "title": "SLEEP, BRAIN FUNCTION, AND ACADEMIC PERFORMANCE",
+          "publication_year": 2020
+        },
+        {
+          "id": "https://openalex.org/W2115680998",
+          "doi": "https://doi.org/10.1111/j.1746-1561.2009.00402.x",
+          "title": "Adolescents’ Sleep Behaviors and Perceptions of Sleep",
+          "publication_year": 2009
+        },
+        {
+          "id": "https://openalex.org/W2476467329",
+          "doi": "https://doi.org/10.15405/epsbs.2016.07.02.23",
+          "title": "Sleep and academic performance of Portuguese Teenagers",
+          "publication_year": 2016
+        },
+        {
+          "id": "https://openalex.org/W2607201770",
+          "doi": "https://doi.org/10.1007/s41105-017-0099-5",
+          "title": "Effects of sleep deprivation on cognitive and physical performance in university students",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W4408105506",
+          "doi": "https://doi.org/10.11648/j.sjedu.20251301.14",
+          "title": "Relating Decision-Making Styles, Examination Questions Types, Sleep Deprivation and Academic Performance of College Students in Tanzania",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W2039097908",
+          "doi": "https://doi.org/10.1046/j.1365-2044.2003.03534.x",
+          "title": "Sleep deprivation and performance",
+          "publication_year": 2003
+        },
+        {
+          "id": "https://openalex.org/W4391839840",
+          "doi": "https://doi.org/10.36948/ijfmr.2024.v06i01.13443",
+          "title": "Influence of Sleep Deprivation on Cognitive Performance",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4213049263",
+          "doi": "https://doi.org/10.47119/ijrp100951220222874",
+          "title": "Relationship of Sleep Satisfaction and the Academic Performance of Grade 12 Students of Talangan Integrated National High School",
+          "publication_year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7215510256",
+          "doi": null,
+          "title": "Relationship between sleep deprivation and academic performance of university students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4322012400",
+          "doi": "https://doi.org/10.53350/pjmhs2023171289",
+          "title": "Impact of Sleep Deprivation on Academic Performance of Nursing Students at CMH, Lahore",
+          "publication_year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7215615178",
+          "doi": null,
+          "title": "Quality and Duration of Sleep: An Intervention in Memory and Academic Performance of Selected Grade 11 Students",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W7215629598",
+          "doi": null,
+          "title": "THE IMPACT OF LACK OF SLEEP ON THE ACADEMIC PERFORMANCE OF GRADE 12 HUMANITIES AND SOCIAL SCIENCES AT IMMACULADA CONCEPCION COLLEGE.",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2169425412",
+          "doi": "https://doi.org/10.5665/sleep.4174",
+          "title": "The Effect of One Night's Sleep Deprivation on Adolescent Neurobehavioral Performance",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W2136956852",
+          "doi": "https://doi.org/10.1080/07448481.2010.483708",
+          "title": "The Prevalence of Sleep Disorders in College Students: Impact on Academic Performance",
+          "publication_year": 2010
+        },
+        {
+          "id": "https://openalex.org/W7169799770",
+          "doi": "https://doi.org/10.67440/ahj.v21i3s.1024",
+          "title": "Adolescent Sleep Deprivation Effects on Cognitive Performance and Academic Achievement Levels",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7215232303",
+          "doi": null,
+          "title": "THE RELATIONSHIP BETWEEN LACK OF SLEEP AND ACADEMIC PERFORMANCE OF GRADE 12 HUMANITIES AND SOCIAL SCIENCES (HUMSS) STUDENTS AT IMMACULADA CONCEPCION COLLEGE",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2108741932",
+          "doi": null,
+          "title": "Incidence of sleep deprivation and its relation with academic performance of undergraduate students of Karachi.",
+          "publication_year": 2015
+        },
+        {
+          "id": "https://openalex.org/W7160827323",
+          "doi": "https://doi.org/10.4103/ijcm.ijcm_899_25",
+          "title": "Prevalence of Sleep Deprivation and its Associations with Depressive Symptoms, Academic Performance, and Sleep Hygiene among School-going Adolescents (12–18 Years) in Urban Delhi",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W2926114645",
+          "doi": null,
+          "title": "The Effects of Sleep Deprivation on Online University Students' Performance",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W4401649805",
+          "doi": "https://doi.org/10.4236/jbm.2024.128014",
+          "title": "The Impact of Sleep Patterns on Academic Performance and Social Integration among Medical Students",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2803621854",
+          "doi": "https://doi.org/10.12816/0045053",
+          "title": "The Interaction between Sleep Quality and Academic Performance among the Medical Students in Taif University",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W7217952768",
+          "doi": null,
+          "title": "THE EFFECT OF SLEEP DEPRIVATION ON ACADEMIC PERFORMANCE AND MOTIVATION AMONG UNIVERSITY STUDENTS IN PESHAWAR",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7215593265",
+          "doi": null,
+          "title": "CHALLENGES ENCOUNTERED BY SELECTED GRADE 12 STEM HONOR STUDENTS AT GENERAL DE JESUS COLLEGE DUE TO SLEEP DEPRIVATION",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2801319254",
+          "doi": "https://doi.org/10.1109/tse.2018.2834900",
+          "title": "Need for Sleep: The Impact of a Night of Sleep Deprivation on Novice Developers’ Performance",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2622433070",
+          "doi": "https://doi.org/10.1038/s41598-017-03171-4",
+          "title": "Irregular sleep/wake patterns are associated with poorer academic performance and delayed circadian and sleep/wake timing",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2586434462",
+          "doi": "https://doi.org/10.1038/srep41678",
+          "title": "Sleep habits, academic performance, and the adolescent brain structure",
+          "publication_year": 2017
+        },
+        {
+          "id": "https://openalex.org/W7112537707",
+          "doi": null,
+          "title": "Influence of Sleep Quality on Academic Performance in College Students in Qatar",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2977675766",
+          "doi": "https://doi.org/10.1038/s41539-019-0055-z",
+          "title": "Sleep quality, duration, and consistency are associated with better academic performance in college students",
+          "publication_year": 2019
+        }
+      ]
+    }
+  ]
+}

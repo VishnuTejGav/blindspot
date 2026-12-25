@@ -1,0 +1,98 @@
+[
+  [
+    43,
+    "thyroid cancer",
+    "autopsy",
+    "thyroid carcinoma",
+    "papillary thyroid cancer",
+    "postmortem"
+  ],
+  [
+    103,
+    "fluid intake",
+    "urinary tract infection",
+    "water intake",
+    "daily water intake",
+    "urinary infection"
+  ],
+  [
+    17,
+    "Japanese encephalitis",
+    "vaccine",
+    "Japanese encephalitis virus",
+    "pediatric Japanese encephalitis",
+    "vaccination"
+  ],
+  [
+    40,
+    "virtual reality",
+    "medical education",
+    "virtual environments",
+    "immersive virtual reality",
+    "health professions education"
+  ],
+  [
+    22,
+    "rabies",
+    "vaccination",
+    "rabies virus",
+    "human rabies",
+    "immunization"
+  ],
+  [
+    27,
+    "tafenoquine",
+    "malaria",
+    "tafenoquine succinate",
+    "weekly tafenoquine",
+    "Plasmodium"
+  ],
+  [
+    47,
+    "deprescribing",
+    "hospital",
+    "medication withdrawal",
+    "geriatric deprescribing",
+    "inpatient"
+  ],
+  [
+    64,
+    "metformin",
+    "gestational diabetes",
+    "metformin hydrochloride",
+    "prenatal metformin",
+    "diabetes in pregnancy"
+  ],
+  [
+    6,
+    "metformin",
+    "insulin",
+    "metformin hydrochloride",
+    "prenatal metformin",
+    "insulin therapy"
+  ],
+  [
+    7,
+    "physical activity",
+    "gestational diabetes",
+    "exercise",
+    "supervised exercise",
+    "diabetes in pregnancy"
+  ],
+  [
+    44,
+    "blue light",
+    "acne",
+    "blue light therapy",
+    "narrowband blue light",
+    "acne vulgaris"
+  ],
+  [
+    12,
+    "methenamine",
+    "urinary tract infection",
+    "hexamine",
+    "methenamine hippurate",
+    "urinary infection"
+  ]
+]

@@ -1,0 +1,18 @@
+{
+  "stage": "scale_500",
+  "title": "500-Question Large-Scale Benchmark",
+  "topicCount": 500,
+  "matchedBudgetK": 60,
+  "expandedBudgetMultiplier": 2,
+  "arms": [
+    "A_original_keyword",
+    "B_expanded_budget",
+    "C_simple_keyword_expansion",
+    "D_single_boolean_expansion",
+    "E_blindspot_perspectives"
+  ],
+  "provider": "openalex",
+  "allowAiPerspectives": false,
+  "notes": "Requires public IR benchmark topics with independently labeled included/relevant references (e.g., sysrev-seed-collection, CLEF TAR). Nominal cost ~$3.50 (4 days on a single free $1/day OpenAlex key or bulk snapshot).",
+  "externalDatasetTarget": "ielab/sysrev-seed-collection + CLEF TAR topics"
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "extension_1000",
+  "title": "1,000-Question Publication Extension",
+  "topicCount": 1000,
+  "matchedBudgetK": 60,
+  "expandedBudgetMultiplier": 2,
+  "arms": [
+    "A_original_keyword",
+    "B_expanded_budget",
+    "C_simple_keyword_expansion",
+    "D_single_boolean_expansion",
+    "E_blindspot_perspectives"
+  ],
+  "provider": "openalex",
+  "allowAiPerspectives": false,
+  "notes": "Optional publication-scale extension. Recommend local OpenAlex snapshot or institutional API tier (~$7.00 nominal search cost online).",
+  "externalDatasetTarget": "OpenAlex local snapshot + labeled systematic-review corpora"
+}
