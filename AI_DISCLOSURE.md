@@ -15,3 +15,7 @@ A recorded authenticated browser run completed in 12.1 seconds. OpenAlex returne
 The repair and depth tests use OpenAlex independently of Gemini. Model interpretations are labeled as hypotheses. The final development pass verified new provider interactions using controlled responses and used the existing authenticated capture for the Gemini example.
 
 The [audit](ROUND_2_INDEPENDENT_AUDIT.md) includes two fallback topics in Round 2. The [stress pilot](SEARCH_STRESS_TEST_RESULTS.md) used no live AI calls for retrieval or warning decisions. Other provider adapters remain inactive.
+
+## Bibliography audit
+
+Saved examples resolve against bundled metadata. Live resolution can send identifiers or titles to OpenAlex. The optional Gemini gap route receives the question, baseline query, work IDs, catalog titles and concepts. Its proposed perspectives are hypotheses. Review exported records and questions before sharing. The saved demonstration works without credentials.

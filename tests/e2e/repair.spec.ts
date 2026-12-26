@@ -6,7 +6,7 @@ test("guided correction works with live APIs blocked and includes the undone tes
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
   await page.screenshot({ path: "test-results/final-home-390.png" });
-  await page.getByRole("button", { name: "Try the saved stress test" }).click();
+  await page.getByRole("button", { name: /Explore a demonstration/ }).click();
   const panel = page.getByRole("region", { name: "Known paper check" });
   await expect(panel.getByText("1 Left")).toBeVisible();
   await expect(panel.getByText(/Verified observation/)).toBeVisible();

@@ -3,7 +3,7 @@ import fs from "node:fs";
 test("known papers, map handoff and private export",async({page})=>{
   await page.setViewportSize({width:1366,height:850});
   await page.goto("/");
-  await page.getByRole("button",{name:/Try the saved stress test/}).click();
+  await page.getByRole("button",{name:/Explore a demonstration/}).click();
   const panel=page.getByRole("region",{name:"Known paper check"});
   await expect(panel.getByText("1 Left")).toBeVisible();
   await expect(panel.getByText("1 Entered")).toBeVisible();

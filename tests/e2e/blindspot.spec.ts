@@ -17,7 +17,7 @@ test("homepage, saved demo dashboard, stress test toggles, drawer, challenge mod
   // 1. Desktop 1366x768 homepage
   await page.setViewportSize({ width: 1366, height: 768 });
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Stress-test your research search" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /See what your search might be missing/i })).toBeVisible();
   await expect(page.getByRole("button", { name: "Analyze Research" })).toBeVisible();
   await page.screenshot({ path: path.join(SCREENSHOT_DIR, "01-home-1366.png"), fullPage: true });
 

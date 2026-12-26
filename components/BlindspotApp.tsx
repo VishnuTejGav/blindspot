@@ -25,9 +25,15 @@ import {
   Trash2,
   XCircle,
 } from "lucide-react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { AuditAction } from "@/lib/analysis/follow-up";
 import { ReferenceCheck, exampleReferences } from "@/components/dashboard/ReferenceCheck";
+
+const BibliographyAudit = dynamic(
+  () => import("@/components/dashboard/BibliographyAudit").then((m) => m.BibliographyAudit),
+  { ssr: false }
+);
 import { stressReport, parseReferences } from "@/lib/analysis/stress";
 import { BlindspotLogo } from "@/components/BlindspotLogo";
 import { ChallengeModal, type DemoSummary } from "@/components/dashboard/ChallengeModal";
@@ -71,6 +77,7 @@ const STAGE_ORDER: Array<{ key: PipelineStageEvent["stage"]; label: string }> = 
 
 export function BlindspotApp({ demos, demoOnly }: BlindspotAppProps) {
   const [auditHistory, setAuditHistory] = useState<AuditAction[]>([]);
+  const [bibAuditOpen, setBibAuditOpen] = useState(false);
   const [guided, setGuided] = useState(false);
   const [references,setReferences] = useState("");
   const [exact,setExact] = useState(false);
@@ -215,19 +222,26 @@ export function BlindspotApp({ demos, demoOnly }: BlindspotAppProps) {
   );
 
   const openSavedDemo = useCallback(
-    async (slug: string, examples=false) => {
+    async (slug: string, examples = false, customRefs?: string) => {
       setErrorMsg(null);
       setIsAnalyzing(true);
+      setBibAuditOpen(false);
       setStages({});
       try {
         const res = await fetch(`/api/demos/${encodeURIComponent(slug)}`);
         if (!res.ok) throw new Error("Saved demonstration could not be loaded.");
         const demo = (await res.json()) as AnalysisResult;
         setQuestionInput(demo.researchQuery.question);
-        setReferences(examples ? exampleReferences : "");
+        setReferences(customRefs !== undefined ? customRefs : examples ? exampleReferences : "");
         applyAnalysis(demo);
-        setGuided(examples);
-        if (examples) requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById("known-paper-check")?.scrollIntoView({block:"start"})));
+        setGuided(examples && customRefs === undefined);
+        if (examples || customRefs) {
+          requestAnimationFrame(() =>
+            requestAnimationFrame(() =>
+              document.getElementById("known-paper-check")?.scrollIntoView({ block: "start" })
+            )
+          );
+        }
       } catch (err) {
         setErrorMsg(err instanceof Error ? err.message : "Could not load saved demo.");
       } finally {
@@ -460,7 +474,7 @@ export function BlindspotApp({ demos, demoOnly }: BlindspotAppProps) {
             type="button"
             onClick={() => {
               abortRef.current?.abort();
-              setAnalysis(null); setReferences(""); setQuestionInput(""); setStrategies(""); setAllowAI(false);
+              setAnalysis(null); setBibAuditOpen(false); setReferences(""); setQuestionInput(""); setStrategies(""); setAllowAI(false);
               setIsAnalyzing(false);
               setErrorMsg(null);
             }}
@@ -501,7 +515,7 @@ export function BlindspotApp({ demos, demoOnly }: BlindspotAppProps) {
               <button
                 type="button"
                 onClick={() => {
-                  setAnalysis(null); setReferences(""); setQuestionInput(""); setStrategies(""); setAllowAI(false);
+                  setAnalysis(null); setBibAuditOpen(false); setReferences(""); setQuestionInput(""); setStrategies(""); setAllowAI(false);
                   setErrorMsg(null);
                 }}
                 className="inline-flex items-center gap-1 rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-medium text-white hover:bg-slate-800 transition-colors"
@@ -537,22 +551,63 @@ export function BlindspotApp({ demos, demoOnly }: BlindspotAppProps) {
           </div>
         )}
 
+        {/* VIEW 0: Personalized Research Audit (Bibliography Import) */}
+        {bibAuditOpen && !isAnalyzing && (
+          <BibliographyAudit
+            demoOnly={demoOnly}
+            activeAnalysis={analysis}
+            onBack={() => setBibAuditOpen(false)}
+            onSendToKnownPapers={(ids, loadSlug) => {
+              const joined = ids.join("\n");
+              setBibAuditOpen(false);
+              if (analysis && (!loadSlug || analysis.demoSlug === loadSlug)) {
+                setReferences(joined);
+                requestAnimationFrame(() =>
+                  document.getElementById("known-paper-check")?.scrollIntoView({ block: "start" })
+                );
+              } else if (loadSlug) {
+                void openSavedDemo(loadSlug, false, joined);
+              } else {
+                setReferences(joined);
+              }
+            }}
+            onRunSuggestedQuery={(q) => {
+              setBibAuditOpen(false);
+              void runLiveAnalysis(q);
+            }}
+          />
+        )}
+
         {/* VIEW 1: Minimal Homepage */}
-        {!analysis && !isAnalyzing && (
-          <section className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20">
+        {!analysis && !isAnalyzing && !bibAuditOpen && (
+          <section className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
             <div className="text-center">
-              <h1 className="text-4xl font-semibold tracking-[-0.035em] text-[#0F172A] sm:text-5xl">
-                Stress-test your research search
+              <h1 className="mx-auto max-w-3xl text-balance text-4xl font-semibold tracking-[-0.035em] text-[#0F172A] sm:text-5xl">
+                See what your search might be missing.
               </h1>
-              <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#64748B] sm:text-lg">
-                Change a phrase and see which papers stay, disappear or enter the top results.
+              <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#64748B] sm:text-lg">
+                Change a phrase or import your bibliography to see which papers stay, disappear, or enter the top results.
               </p>
 
-              <button type="button" onClick={() => void openSavedDemo("sleep-academic", true)}
-                className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-blue-900 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800">
-                Try the saved stress test <ArrowRight size={16} aria-hidden="true"/>
-              </button>
-              <p className="mt-2 text-xs text-slate-600">Follow three papers through a wording change and a correction.</p>
+              <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => void openSavedDemo("sleep-academic", true)}
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-blue-900 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800 transition-colors"
+                >
+                  Explore a demonstration <ArrowRight size={16} aria-hidden="true" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setBibAuditOpen(true)}
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-50 transition-colors"
+                >
+                  Import references
+                </button>
+              </div>
+              <p className="mt-2 text-xs text-slate-600">
+                Saved sleep stress test (3 papers + correction) or offline 6-paper BibTeX audit.
+              </p>
 
               {demoOnly && <p className="mt-3 text-sm font-medium text-slate-700">Saved demo mode. Live searches are paused.</p>}
 
@@ -786,7 +841,7 @@ export function BlindspotApp({ demos, demoOnly }: BlindspotAppProps) {
         )}
 
         {/* VIEW 3: Full Research Dashboard */}
-        {analysis && !isAnalyzing && (
+        {analysis && !isAnalyzing && !bibAuditOpen && (
           <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 space-y-6">
             {/* Dashboard Header & Export Actions */}
             <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
@@ -821,6 +876,13 @@ export function BlindspotApp({ demos, demoOnly }: BlindspotAppProps) {
               </div>
 
               <div className="flex flex-wrap items-center gap-2 shrink-0 no-print">
+                <button
+                  type="button"
+                  onClick={() => setBibAuditOpen(true)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-900 hover:bg-blue-100 transition-colors"
+                >
+                  Import bibliography
+                </button>
                 {analysis.isSavedDemo && (
                   <button
                     type="button"
